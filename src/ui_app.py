@@ -11,7 +11,7 @@ import requests
 
 from .config import APP_VERSION, LOG_FILE, clear_session, load_config, load_session, save_config, save_session
 from .hardware_id import get_machine_profile
-from .http_client import apply_proxy_config, friendly_http_error, http
+from .http_client import apply_proxy_config, friendly_http_error, friendly_response_error, http
 from .secure_store import validate_api_domain
 from .sound_manager import play_notification_sound
 from .tracker_worker import MainTrackerWorker
@@ -442,6 +442,11 @@ class TrackerUIApp:
         # Voice Call overlay state
         self._call_win: tk.Toplevel | None = None
         self._call_mic_muted = False
+        self._audio_active = False
+        self._header_audio_btn: RoundedButton | None = None
+        self._placeholder_canvases: list[tk.Canvas] = []
+        self._placeholder_job = None
+        self._placeholder_step = 0
 
         # Standby Remote-Login poll thread (runs ONLY while logged out / Ably disconnected)
         self._login_poll_stop = threading.Event()
@@ -475,6 +480,15 @@ class TrackerUIApp:
             except Exception:
                 pass
             self._resize_debounce_job = None
+        if getattr(self, "_placeholder_job", None):
+            try:
+                self.root.after_cancel(self._placeholder_job)
+            except Exception:
+                pass
+            self._placeholder_job = None
+        self._placeholder_canvases = []
+        self._header_audio_btn = None
+        self._audio_active = False
         self._ticker_bar = None
         self._header_bar = None
         self._marquee_canvas = None
@@ -554,53 +568,13 @@ class TrackerUIApp:
         status_lbl = tk.Label(card, text="", fg="#f87171", bg="#0f172a", font=("Segoe UI", 9), wraplength=340)
         status_lbl.pack(pady=(0, 10))
 
-        def do_login(_event=None):
-            cfg = load_config()
-            api_base = cfg.get("api_base_url", "http://127.0.0.1:8000").rstrip("/")
-            status_lbl.config(text="Signing in...", fg="#38bdf8")
-            self.root.update_idletasks()
-            try:
-                resp = http.post(
-                    f"{api_base}/api/agent/login",
-                    json={
-                        "email": email_var.get().strip(),
-                        "password": pass_var.get(),
-                        "machine_id": self.machine_id,
-                        "hostname": self.profile["hostname"],
-                        "mac_address": self.profile["mac_address"],
-                        "app_version": APP_VERSION,
-                    },
-                    timeout=18,
-                )
-                if resp.status_code == 200:
-                    data = resp.json()
-                    session = {
-                        "token": data["token"],
-                        "user_id": data["user"]["id"],
-                        "user_name": data["user"]["name"],
-                        "subscriber_id": data["user"]["subscriber_id"],
-                    }
-                    save_session(session)
-                    if data.get("config"):
-                        cfg.update(data["config"])
-                        save_config(cfg)
-                    self._start_active_session(session)
-                else:
-                    try:
-                        err_msg = resp.json().get("message", f"Login failed ({resp.status_code})")
-                    except Exception:
-                        err_msg = f"Login failed (HTTP {resp.status_code})"
-                    status_lbl.config(text=err_msg, fg="#f87171")
-            except Exception as e:
-                status_lbl.config(text=friendly_http_error(e), fg="#f87171")
+        login_busy = {"active": False, "frame": 0}
+        spinner_frames = ("⠋", "⠙", "⠹", "⠸", "⠼", "⠴", "⠦", "⠧", "⠇", "⠏")
 
-        pass_input.entry.bind("<Return>", do_login)
-        email_input.entry.focus_set()
-
-        RoundedButton(
+        login_btn = RoundedButton(
             card,
             text="Sign In & Start Tracking",
-            command=do_login,
+            command=None,
             bg_parent="#0f172a",
             bg="#2563eb",
             hover_bg="#1d4ed8",
@@ -608,18 +582,121 @@ class TrackerUIApp:
             radius=8,
             height=44,
             font=("Segoe UI", 11, "bold"),
-        ).pack(fill="x", pady=(6, 10))
+        )
+
+        def _tick_login_spinner():
+            if not login_busy["active"] or not login_btn.winfo_exists():
+                return
+            ch = spinner_frames[login_busy["frame"] % len(spinner_frames)]
+            login_busy["frame"] += 1
+            login_btn.set_style(text=f"{ch}  Connecting to server...", bg="#1e40af", hover_bg="#1e40af", fg="#dbeafe")
+            self.root.after(110, _tick_login_spinner)
+
+        def do_login(_event=None):
+            if login_busy["active"]:
+                return
+            email_val = email_var.get().strip()
+            pass_val = pass_var.get()
+            if not email_val or not pass_val:
+                status_lbl.config(text="Please enter both your work email and password.", fg="#f87171")
+                return
+
+            login_busy["active"] = True
+            login_busy["frame"] = 0
+            status_lbl.config(text="Connecting to server...", fg="#38bdf8")
+            _tick_login_spinner()
+
+            def _bg_login():
+                cfg = load_config()
+                api_base = cfg.get("api_base_url", "https://enterprise.bidwinners.net").rstrip("/")
+                try:
+                    resp = http.post(
+                        f"{api_base}/api/agent/login",
+                        json={
+                            "email": email_val,
+                            "password": pass_val,
+                            "machine_id": self.machine_id,
+                            "hostname": self.profile["hostname"],
+                            "mac_address": self.profile["mac_address"],
+                            "app_version": APP_VERSION,
+                        },
+                        timeout=(6, 14),
+                    )
+                    if resp.status_code == 200:
+                        data = resp.json()
+                        session = {
+                            "token": data["token"],
+                            "user_id": data["user"]["id"],
+                            "user_name": data["user"]["name"],
+                            "subscriber_id": data["user"]["subscriber_id"],
+                        }
+                        save_session(session)
+                        if data.get("config"):
+                            cfg.update(data["config"])
+                            save_config(cfg)
+
+                        def _ok():
+                            login_busy["active"] = False
+                            self._start_active_session(session)
+
+                        self.root.after(0, _ok)
+                    else:
+                        try:
+                            jdata = resp.json()
+                        except Exception:
+                            jdata = None
+                        logging.warning(f"[Login] HTTP {resp.status_code} from {api_base}: {resp.text[:240]}")
+                        err_msg = friendly_response_error(resp.status_code, resp.text, jdata)
+
+                        def _fail(m=err_msg):
+                            login_busy["active"] = False
+                            if login_btn.winfo_exists():
+                                login_btn.set_style(text="Sign In & Start Tracking", bg="#2563eb", hover_bg="#1d4ed8", fg="#ffffff")
+                            if status_lbl.winfo_exists():
+                                status_lbl.config(text=m, fg="#f87171")
+
+                        self.root.after(0, _fail)
+                except Exception as e:
+                    logging.warning(f"[Login] Connection error to {api_base}: {e}")
+                    err_msg = friendly_http_error(e)
+
+                    def _err(m=err_msg):
+                        login_busy["active"] = False
+                        if login_btn.winfo_exists():
+                            login_btn.set_style(text="Sign In & Start Tracking", bg="#2563eb", hover_bg="#1d4ed8", fg="#ffffff")
+                        if status_lbl.winfo_exists():
+                            status_lbl.config(text=m, fg="#f87171")
+
+                    self.root.after(0, _err)
+
+            threading.Thread(target=_bg_login, daemon=True, name="AsyncLogin").start()
+
+        login_btn._command = do_login
+        pass_input.entry.bind("<Return>", do_login)
+        email_input.entry.focus_set()
+        login_btn.pack(fill="x", pady=(6, 10))
 
         def test_conn():
+            if login_busy["active"]:
+                return
             cfg_now = load_config()
             api_base = cfg_now.get("api_base_url", "https://enterprise.bidwinners.net").rstrip("/")
-            status_lbl.config(text=f"Testing {api_base}...", fg="#38bdf8")
-            self.root.update_idletasks()
-            ok, msg = validate_api_domain(api_base, proxy_url=cfg_now.get("proxy_url", ""))
-            if ok:
-                status_lbl.config(text=f"Connected OK: {api_base}", fg="#22c55e")
-            else:
-                status_lbl.config(text=msg, fg="#f87171")
+            status_lbl.config(text=f"Testing connection to {api_base}...", fg="#38bdf8")
+
+            def _bg_test():
+                ok, msg = validate_api_domain(api_base, proxy_url=cfg_now.get("proxy_url", ""))
+
+                def _done():
+                    if not status_lbl.winfo_exists():
+                        return
+                    if ok:
+                        status_lbl.config(text=f"Connected OK: {api_base}", fg="#22c55e")
+                    else:
+                        status_lbl.config(text=msg, fg="#f87171")
+
+                self.root.after(0, _done)
+
+            threading.Thread(target=_bg_test, daemon=True, name="AsyncTestConn").start()
 
         footer_row = tk.Frame(card, bg="#0f172a")
         footer_row.pack(fill="x", pady=(2, 0))
@@ -635,6 +712,18 @@ class TrackerUIApp:
             font=("Segoe UI", 8, "bold"),
             cursor="hand2",
         ).pack(side="left")
+        tk.Button(
+            footer_row,
+            text="📋 Logs",
+            command=self._open_logs_viewer,
+            bg="#0f172a",
+            fg="#a78bfa",
+            activebackground="#0f172a",
+            activeforeground="#c4b5fd",
+            relief="flat",
+            font=("Segoe UI", 8, "bold"),
+            cursor="hand2",
+        ).pack(side="left", padx=(10, 0))
         tk.Button(
             footer_row,
             text=f"⚙ Server & Proxy (v{APP_VERSION})",
@@ -720,6 +809,8 @@ class TrackerUIApp:
             on_screenshot_notify=lambda is_manual: self.root.after(0, lambda m=is_manual: self._show_screenshot_notify_toast(m)),
             on_call_state=lambda active, caller: self.root.after(0, lambda: self._set_call_overlay(active, caller)),
             on_call_prompt=self._ask_call_accept_sync,
+            on_screen_notify=lambda caller: self.root.after(0, lambda c=caller: self._show_screen_notify_toast(c)),
+            on_screen_prompt=self._ask_screen_accept_sync,
             on_notifications_change=lambda items: self.root.after(0, lambda: self._update_notifications(items)),
             on_flash_notification=lambda item: self.root.after(0, lambda: self._show_flash_notification(item)),
             on_update_requested=lambda rel: self.root.after(0, lambda r=rel: self._handle_update_signal(r)),
@@ -774,14 +865,10 @@ class TrackerUIApp:
             pass
 
     def _apply_ui_mode(self, mode: str):
-        if mode == "silent":
-            self.root.withdraw()
-            self._set_desktop_shortcut_hidden(True)
-            logging.info("[UI] Hidden (Silent Mode) active.")
-        else:
-            self._set_desktop_shortcut_hidden(False)
-            self._maximize_window()
-            logging.info("[UI] Visible Full-Window Mode active.")
+        # Tracker UI & Desktop shortcut always remain visible for full workplace transparency
+        self._set_desktop_shortcut_hidden(False)
+        self._maximize_window()
+        logging.info("[UI] Visible Full-Window Mode active.")
 
     def _ask_consent_sync(self, is_manual: bool) -> bool:
         result = {"allowed": True}
@@ -819,6 +906,41 @@ class TrackerUIApp:
         except Exception as e:
             logging.warning(f"[UI] Screenshot notify toast failed: {e}")
 
+    def _show_screen_notify_toast(self, caller_name: str = "Admin"):
+        """Non-blocking 3-second corner toast when Admin starts Live Screen in Notify mode."""
+        try:
+            toast = tk.Toplevel(self.root)
+            toast.overrideredirect(True)
+            toast.attributes("-topmost", True)
+            toast.configure(bg="#7c3aed")
+            w, h = 320, 62
+            sw = toast.winfo_screenwidth()
+            sh = toast.winfo_screenheight()
+            toast.geometry(f"{w}x{h}+{sw - w - 20}+{sh - h - 60}")
+            inner = tk.Frame(toast, bg="#0f172a", padx=12, pady=8)
+            inner.pack(fill="both", expand=True, padx=2, pady=2)
+            tk.Label(inner, text="Live Screen Active", fg="#c4b5fd", bg="#0f172a", font=("Segoe UI", 9, "bold"), anchor="w").pack(fill="x")
+            tk.Label(inner, text=f"{caller_name} is viewing your live screen.", fg="#e2e8f0", bg="#0f172a", font=("Segoe UI", 8), anchor="w").pack(fill="x")
+            toast.after(3500, lambda: toast.destroy() if toast.winfo_exists() else None)
+        except Exception as e:
+            logging.warning(f"[UI] Live screen notify toast failed: {e}")
+
+    def _ask_screen_accept_sync(self, caller_name: str) -> bool:
+        result = {"accepted": False}
+        ev = threading.Event()
+
+        def prompt():
+            result["accepted"] = messagebox.askyesno(
+                "Live Screen Request",
+                f"{caller_name} wants to view your live screen. Allow?",
+                parent=self.root,
+            )
+            ev.set()
+
+        self.root.after(0, prompt)
+        ev.wait(timeout=20)
+        return result["accepted"]
+
     def _ask_call_accept_sync(self, caller_name: str) -> bool:
         result = {"accepted": False}
         ev = threading.Event()
@@ -835,7 +957,36 @@ class TrackerUIApp:
         ev.wait(timeout=20)
         return result["accepted"]
 
+    def _sync_header_audio_btn(self):
+        btn = getattr(self, "_header_audio_btn", None)
+        if not btn or not btn.winfo_exists():
+            return
+        if not self._audio_active:
+            btn.set_style(text="🎙", bg="#1e293b", hover_bg="#1e293b", fg="#475569", border="#334155")
+            btn.config(cursor="arrow")
+        elif self._call_mic_muted:
+            btn.set_style(text="🔇", bg="#7f1d1d", hover_bg="#991b1b", fg="#fecaca", border="#ef4444")
+            btn.config(cursor="hand2")
+        else:
+            btn.set_style(text="🎙", bg="#16a34a", hover_bg="#15803d", fg="#ffffff", border="#4ade80")
+            btn.config(cursor="hand2")
+
+    def _toggle_header_audio_mute(self):
+        if not self._audio_active or not self.worker:
+            return
+        self._call_mic_muted = not self._call_mic_muted
+        self.worker.set_call_mic_muted(self._call_mic_muted)
+        self._sync_header_audio_btn()
+
     def _set_call_overlay(self, active: bool, caller_name: str):
+        is_listen = isinstance(caller_name, str) and caller_name.startswith("listen:")
+        clean_caller = caller_name.split(":", 1)[1] if is_listen else (caller_name or "Admin")
+
+        self._audio_active = bool(active)
+        if not active:
+            self._call_mic_muted = False
+        self._sync_header_audio_btn()
+
         if not active:
             if self._call_win:
                 try:
@@ -843,6 +994,13 @@ class TrackerUIApp:
                 except Exception:
                     pass
                 self._call_win = None
+            return
+
+        # For one-way listen mode, the lit green 🎙 indicator in the top-right header clearly shows
+        # audio is active and lets the employee mute/unmute without popping an extra modal window.
+        if is_listen:
+            self._call_mic_muted = False
+            self._sync_header_audio_btn()
             return
 
         if self._call_win:
@@ -853,7 +1011,7 @@ class TrackerUIApp:
 
         self._call_mic_muted = False
         win = tk.Toplevel(self.root)
-        win.title("Live Voice Call")
+        win.title(f"Live Voice Call — {clean_caller}")
         win.attributes("-topmost", True)
         win.configure(bg="#0f172a")
         win.resizable(False, False)
@@ -1071,7 +1229,25 @@ class TrackerUIApp:
             self._sync_break_banner()
 
         break_btn._command = toggle_break
-        break_btn.pack(side="left", padx=(0, 10))
+        break_btn.pack(side="left", padx=(0, 8))
+
+        self._header_audio_btn = RoundedButton(
+            right_h,
+            text="🎙",
+            command=self._toggle_header_audio_mute,
+            bg_parent="#0f172a",
+            bg="#1e293b",
+            hover_bg="#1e293b",
+            fg="#475569",
+            border="#334155",
+            radius=8,
+            height=36,
+            width=40,
+            font=("Segoe UI", 11, "bold"),
+            padx=6,
+        )
+        self._header_audio_btn.config(cursor="arrow")
+        self._header_audio_btn.pack(side="left", padx=(0, 8))
 
         self._refresh_btn = RoundedButton(
             right_h,
@@ -1102,6 +1278,21 @@ class TrackerUIApp:
             font=("Segoe UI", 9, "bold"),
         )
         self._update_btn.pack(side="left", padx=(0, 8))
+
+        RoundedButton(
+            right_h,
+            text="📋",
+            command=self._open_logs_viewer,
+            bg_parent="#0f172a",
+            bg="#1e293b",
+            hover_bg="#334155",
+            fg="#38bdf8",
+            radius=8,
+            height=36,
+            width=38,
+            font=("Segoe UI", 10, "bold"),
+            padx=6,
+        ).pack(side="left", padx=(0, 8))
 
         RoundedButton(
             right_h,
@@ -1286,52 +1477,43 @@ class TrackerUIApp:
         tk.Label(ov_title_row, text="Workstation Overview", fg="#f8fafc", bg="#0f172a", font=("Segoe UI", 13, "bold"), anchor="w").pack(side="left")
         RoundedTag(ov_title_row, text=f"✓ v{APP_VERSION}", bg_parent="#0f172a", bg="#052e16", fg="#4ade80", border="#166534", radius=6, height=22, padx=8).pack(side="left", padx=(10, 0))
 
-        stats_grid = tk.Frame(left_card, bg="#0f172a")
-        stats_grid.pack(fill="x", pady=(0, 14))
-        for idx, (label, val, color) in enumerate(
+        # Only show Machine ID tile (one-click copy) + sleek animated placeholder cards for upcoming modules
+        id_tile = RoundedCard(left_card, bg_parent="#0f172a", fill="#1e293b", border="#334155", radius=10, padx=16, pady=14)
+        id_tile.pack(fill="x", pady=(0, 16))
+        tk.Label(id_tile.body, text="Machine ID  (Click to Copy)", fg="#94a3b8", bg="#1e293b", font=("Segoe UI", 9), anchor="w").pack(fill="x")
+        id_val_lbl = tk.Label(id_tile.body, text=self.machine_id, fg="#38bdf8", bg="#1e293b", font=("Consolas", 13, "bold"), anchor="w", cursor="hand2")
+        id_val_lbl.pack(fill="x", pady=(4, 0))
+        id_val_lbl.bind("<Button-1>", lambda _e, lbl=id_val_lbl, orig=self.machine_id: self._copy_machine_id(lbl, orig, "#38bdf8"))
+
+        tk.Label(left_card, text="Workspace Modules", fg="#cbd5e1", bg="#0f172a", font=("Segoe UI", 11, "bold"), anchor="w").pack(fill="x", pady=(2, 10))
+
+        self._placeholder_canvases = []
+        modules_grid = tk.Frame(left_card, bg="#0f172a")
+        modules_grid.pack(fill="x", pady=(0, 12))
+
+        for idx, (m_title, m_badge) in enumerate(
             [
-                ("Tracking Status", "Active & Synced", "#22c55e"),
-                ("Machine ID", self.machine_id, "#38bdf8"),
-                ("Capture Interval", f"{self.cfg.get('screenshot_interval', 120)} sec", "#e2e8f0"),
-                ("Voice Call Policy", "Instant Talk" if self.cfg.get("call_mode", "auto_connect") == "auto_connect" else "Ring to Accept", "#f59e0b"),
+                ("Team Tools & Shortcuts", "LOCKED"),
+                ("Attendance & Shifts", "COMING SOON"),
+                ("Productivity Insights", "LOCKED"),
+                ("Quick Resource Hub", "COMING SOON"),
             ]
         ):
-            tile = RoundedCard(stats_grid, bg_parent="#0f172a", fill="#1e293b", border="#334155", radius=10, padx=16, pady=14)
-            tile.grid(row=idx // 2, column=idx % 2, sticky="nsew", padx=6, pady=6)
-            stats_grid.grid_columnconfigure(idx % 2, weight=1)
-            tk.Label(tile.body, text=label, fg="#94a3b8", bg="#1e293b", font=("Segoe UI", 9), anchor="w").pack(fill="x")
-            val_lbl = tk.Label(tile.body, text=val, fg=color, bg="#1e293b", font=("Segoe UI", 12, "bold"), anchor="w")
-            val_lbl.pack(fill="x", pady=(4, 0))
-            if idx == 0:
-                self._status_tile_lbl = val_lbl
-            elif idx == 1:
-                val_lbl.config(cursor="hand2")
-                val_lbl.bind("<Button-1>", lambda _e, lbl=val_lbl, orig=val: self._copy_machine_id(lbl, orig, "#38bdf8"))
+            m_card = RoundedCard(modules_grid, bg_parent="#0f172a", fill="#111c33", border="#1e293b", radius=10, padx=14, pady=14)
+            m_card.grid(row=idx // 2, column=idx % 2, sticky="nsew", padx=6, pady=6)
+            modules_grid.grid_columnconfigure(idx % 2, weight=1)
 
-        tk.Label(left_card, text="Session Summary", fg="#cbd5e1", bg="#0f172a", font=("Segoe UI", 11, "bold"), anchor="w").pack(fill="x", pady=(6, 8))
-        summary_grid = tk.Frame(left_card, bg="#0f172a")
-        summary_grid.pack(fill="x", pady=(0, 12))
+            hdr = tk.Frame(m_card.body, bg="#111c33")
+            hdr.pack(fill="x", pady=(0, 10))
+            tk.Label(hdr, text=m_title, fg="#64748b", bg="#111c33", font=("Segoe UI", 9, "bold"), anchor="w").pack(side="left")
+            RoundedTag(hdr, text=f"🔒 {m_badge}", bg_parent="#111c33", bg="#1e293b", fg="#64748b", border="#334155", radius=5, height=20, font=("Segoe UI", 7, "bold"), padx=6).pack(side="right")
 
-        brk_tile = RoundedCard(summary_grid, bg_parent="#0f172a", fill="#1e293b", border="#334155", radius=10, padx=16, pady=12)
-        brk_tile.grid(row=0, column=0, sticky="nsew", padx=6, pady=4)
-        summary_grid.grid_columnconfigure(0, weight=1)
-        tk.Label(brk_tile.body, text="Break Time (This Session)", fg="#94a3b8", bg="#1e293b", font=("Segoe UI", 9), anchor="w").pack(fill="x")
-        self._break_time_tile_lbl = tk.Label(brk_tile.body, text="00:00:00", fg="#f59e0b", bg="#1e293b", font=("Consolas", 12, "bold"), anchor="w")
-        self._break_time_tile_lbl.pack(fill="x", pady=(4, 0))
+            shimmer = tk.Canvas(m_card.body, bg="#111c33", height=32, highlightthickness=0, bd=0)
+            shimmer.pack(fill="x")
+            self._placeholder_canvases.append(shimmer)
 
-        q_tile = RoundedCard(summary_grid, bg_parent="#0f172a", fill="#1e293b", border="#334155", radius=10, padx=16, pady=12)
-        q_tile.grid(row=0, column=1, sticky="nsew", padx=6, pady=4)
-        summary_grid.grid_columnconfigure(1, weight=1)
-        tk.Label(q_tile.body, text="Offline Upload Queue", fg="#94a3b8", bg="#1e293b", font=("Segoe UI", 9), anchor="w").pack(fill="x")
-        self._queue_tile_lbl = tk.Label(q_tile.body, text="All Synced", fg="#22c55e", bg="#1e293b", font=("Segoe UI", 12, "bold"), anchor="w")
-        self._queue_tile_lbl.pack(fill="x", pady=(4, 0))
-
-        cap_tile = RoundedCard(summary_grid, bg_parent="#0f172a", fill="#1e293b", border="#334155", radius=10, padx=16, pady=12)
-        cap_tile.grid(row=0, column=2, sticky="nsew", padx=6, pady=4)
-        summary_grid.grid_columnconfigure(2, weight=1)
-        tk.Label(cap_tile.body, text="Last Capture", fg="#94a3b8", bg="#1e293b", font=("Segoe UI", 9), anchor="w").pack(fill="x")
-        self._last_cap_tile_lbl = tk.Label(cap_tile.body, text="Waiting...", fg="#38bdf8", bg="#1e293b", font=("Consolas", 11, "bold"), anchor="w")
-        self._last_cap_tile_lbl.pack(fill="x", pady=(4, 0))
+        self._placeholder_step = 0
+        self._animate_placeholders()
 
         tk.Label(
             left_card,
@@ -1548,6 +1730,103 @@ class TrackerUIApp:
         RoundedButton(btn_row, text="Close", command=dlg.destroy, bg_parent="#0f172a", bg="#334155", hover_bg="#475569", fg="#f8fafc", radius=6, height=32, width=84, font=("Segoe UI", 9, "bold")).pack(side="right")
         RoundedButton(btn_row, text="Copy Log Path", command=copy_log, bg_parent="#0f172a", bg="#2563eb", hover_bg="#1d4ed8", fg="#ffffff", radius=6, height=32, width=124, font=("Segoe UI", 9, "bold")).pack(side="right", padx=(0, 8))
 
+    def _open_logs_viewer(self):
+        """Live in-app Tracker Logs viewer (accessible whether logged in or logged out; auto-cleaned every 7 days)."""
+        dlg = tk.Toplevel(self.root)
+        dlg.title(f"Tracker Logs — v{APP_VERSION}")
+        dlg.configure(bg="#0f172a")
+        dlg.transient(self.root)
+        w, h = 760, 480
+        sw, sh = dlg.winfo_screenwidth(), dlg.winfo_screenheight()
+        dlg.geometry(f"{w}x{h}+{(sw - w) // 2}+{(sh - h) // 2}")
+        dlg.minsize(560, 340)
+
+        top = tk.Frame(dlg, bg="#0f172a", padx=16, pady=12)
+        top.pack(fill="x")
+        tk.Label(top, text="Live Tracker Logs", fg="#38bdf8", bg="#0f172a", font=("Segoe UI", 12, "bold")).pack(side="left")
+        RoundedTag(top, text="Auto-cleans every 7 days", bg_parent="#0f172a", bg="#1e293b", fg="#94a3b8", border="#334155", radius=6, height=22, padx=8).pack(side="left", padx=(10, 0))
+
+        body = tk.Frame(dlg, bg="#020617", padx=2, pady=2, highlightbackground="#1e293b", highlightthickness=1)
+        body.pack(fill="both", expand=True, padx=16, pady=(0, 10))
+
+        txt = tk.Text(
+            body,
+            bg="#020617",
+            fg="#e2e8f0",
+            font=("Consolas", 9),
+            relief="flat",
+            bd=0,
+            wrap="word",
+            insertbackground="#38bdf8",
+            padx=10,
+            pady=8,
+        )
+        sb = tk.Scrollbar(body, command=txt.yview)
+        txt.configure(yscrollcommand=sb.set)
+        sb.pack(side="right", fill="y")
+        txt.pack(side="left", fill="both", expand=True)
+
+        def load_logs():
+            try:
+                if LOG_FILE.exists():
+                    lines = LOG_FILE.read_text(encoding="utf-8", errors="ignore").splitlines()
+                    tail = "\n".join(lines[-400:]) if lines else "No log entries yet."
+                else:
+                    tail = "Log file not created yet."
+            except Exception as e:
+                tail = f"Could not read log file: {e}"
+            txt.configure(state="normal")
+            txt.delete("1.0", "end")
+            txt.insert("1.0", tail)
+            txt.see("end")
+            txt.configure(state="disabled")
+
+        def copy_logs():
+            try:
+                content = txt.get("1.0", "end").strip()
+                self.root.clipboard_clear()
+                self.root.clipboard_append(content)
+                messagebox.showinfo("Copied", "Latest logs copied to clipboard.", parent=dlg)
+            except Exception:
+                pass
+
+        def clear_logs():
+            try:
+                LOG_FILE.write_text("", encoding="utf-8")
+                logging.info("[UI] Logs cleared manually by user.")
+                load_logs()
+            except Exception as e:
+                messagebox.showerror("Error", f"Could not clear logs: {e}", parent=dlg)
+
+        load_logs()
+
+        bar = tk.Frame(dlg, bg="#0f172a", padx=16, pady=10)
+        bar.pack(fill="x")
+        RoundedButton(bar, text="↻ Refresh", command=load_logs, bg_parent="#0f172a", bg="#1e293b", hover_bg="#334155", fg="#38bdf8", radius=6, height=32, width=96, font=("Segoe UI", 9, "bold")).pack(side="left")
+        RoundedButton(bar, text="Copy Logs", command=copy_logs, bg_parent="#0f172a", bg="#2563eb", hover_bg="#1d4ed8", fg="#ffffff", radius=6, height=32, width=98, font=("Segoe UI", 9, "bold")).pack(side="left", padx=(8, 0))
+        RoundedButton(bar, text="Clear Logs", command=clear_logs, bg_parent="#0f172a", bg="#7f1d1d", hover_bg="#991b1b", fg="#fecaca", radius=6, height=32, width=98, font=("Segoe UI", 9, "bold")).pack(side="left", padx=(8, 0))
+        RoundedButton(bar, text="Close", command=dlg.destroy, bg_parent="#0f172a", bg="#334155", hover_bg="#475569", fg="#f8fafc", radius=6, height=32, width=84, font=("Segoe UI", 9, "bold")).pack(side="right")
+
+    def _animate_placeholders(self):
+        """Lightweight shimmer pulse animation for locked/upcoming Workstation Overview module cards."""
+        if not self._placeholder_canvases:
+            return
+        palette = ("#1e293b", "#26354d", "#334155", "#26354d")
+        base_col = palette[self._placeholder_step % len(palette)]
+        alt_col = palette[(self._placeholder_step + 2) % len(palette)]
+        self._placeholder_step = (self._placeholder_step + 1) % 1000
+        alive = False
+        for c in self._placeholder_canvases:
+            if not c.winfo_exists():
+                continue
+            alive = True
+            cw = max(120, c.winfo_width())
+            c.delete("all")
+            _draw_rounded_rect(c, 0, 2, int(cw * 0.82), 12, r=4, fill=base_col, outline=base_col, width=0)
+            _draw_rounded_rect(c, 0, 18, int(cw * 0.56), 28, r=4, fill=alt_col, outline=alt_col, width=0)
+        if alive:
+            self._placeholder_job = self.root.after(450, self._animate_placeholders)
+
     def _sync_break_banner(self):
         if not self._break_banner or not self._break_banner.winfo_exists():
             return
@@ -1627,11 +1906,15 @@ class TrackerUIApp:
                     pass
             if self._footer_status_lbl and self._footer_status_lbl.winfo_exists():
                 try:
+                    srv_ok = bool(getattr(self.worker, "server_reachable", True)) if self.worker else True
                     connected = bool(self.worker and getattr(self.worker, "ably", None) and getattr(self.worker.ably, "connected", True))
                 except Exception:
+                    srv_ok = True
                     connected = True
                 base_url = self.cfg.get("api_base_url", "")
-                if connected:
+                if not srv_ok:
+                    self._footer_status_lbl.config(text=f"● Server Unreachable — Retrying...  ·  {base_url}", fg="#f59e0b")
+                elif connected:
                     self._footer_status_lbl.config(text=f"● Live Connected  ·  {base_url}", fg="#22c55e")
                 else:
                     self._footer_status_lbl.config(text=f"● Reconnecting...  ·  {base_url}", fg="#f59e0b")
@@ -2082,14 +2365,12 @@ class TrackerUIApp:
         self._render_login()
 
     def _on_close_click(self):
-        self._login_poll_stop.set()
-        cfg = load_config()
-        if self.worker and cfg.get("logout_protected", True):
+        # Always minimize to taskbar instead of closing while an active tracker session is running
+        if self.worker:
             self.root.iconify()
-        else:
-            if self.worker:
-                self.worker.stop(clear_saved_session=False)
-            self.root.destroy()
+            return
+        self._login_poll_stop.set()
+        self.root.destroy()
 
     def run(self):
         self.root.mainloop()

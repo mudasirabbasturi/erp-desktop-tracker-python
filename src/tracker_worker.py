@@ -58,6 +58,8 @@ class MainTrackerWorker:
         on_screenshot_notify=None,
         on_call_state=None,
         on_call_prompt=None,
+        on_screen_notify=None,
+        on_screen_prompt=None,
         on_notifications_change=None,
         on_flash_notification=None,
         on_update_requested=None,
@@ -69,6 +71,8 @@ class MainTrackerWorker:
         self.on_screenshot_notify = on_screenshot_notify
         self.on_call_state = on_call_state
         self.on_call_prompt = on_call_prompt
+        self.on_screen_notify = on_screen_notify
+        self.on_screen_prompt = on_screen_prompt
         self.on_notifications_change = on_notifications_change
         self.on_flash_notification = on_flash_notification
         self.on_update_requested = on_update_requested
@@ -103,6 +107,8 @@ class MainTrackerWorker:
             is_sensitive_fn=self._is_sensitive_active,
             on_call_state=self.on_call_state,
             on_call_prompt=self.on_call_prompt,
+            on_screen_notify=self.on_screen_notify,
+            on_screen_prompt=self.on_screen_prompt,
         )
 
     def start(self) -> None:
@@ -112,8 +118,10 @@ class MainTrackerWorker:
             return
 
         self._stop_event.clear()
-        self.refresh_config_from_server()
-        threading.Thread(target=self.sync_notifications_from_server, daemon=True).start()
+        self.server_reachable = True
+        # Run initial config & notification sync off the UI thread so blocked IPs/offline servers never freeze startup!
+        threading.Thread(target=self.refresh_config_from_server, daemon=True, name="InitialConfigSync").start()
+        threading.Thread(target=self.sync_notifications_from_server, daemon=True, name="InitialNotifSync").start()
 
         # Start persistent SQLite upload worker
         self.queue.start_worker()
@@ -233,14 +241,18 @@ class MainTrackerWorker:
                     if apply_remote_domain_if_valid(remote_domain):
                         self.cfg["api_base_url"] = remote_domain.strip().rstrip("/")
                         logging.info(f"[MainTracker] Safely migrated API domain to {self.cfg['api_base_url']}")
+                self.server_reachable = True
                 logging.info("[MainTracker] Config synced from server and saved to config.json.")
                 if self.on_ui_mode_change:
                     self.on_ui_mode_change(self.cfg.get("ui_mode", "with_ui"))
                 if update_cmd and self.on_update_requested:
                     self.on_update_requested(update_cmd)
             else:
+                if resp.status_code >= 500:
+                    self.server_reachable = False
                 logging.warning(f"[MainTracker] Config sync returned HTTP {resp.status_code}")
         except Exception as e:
+            self.server_reachable = False
             logging.warning(f"[MainTracker] Config sync failed (using cached config.json): {e}")
 
     def _on_network_reconnected(self) -> None:
@@ -273,6 +285,7 @@ class MainTrackerWorker:
             "notification_sound": "notification_sound",
             "logout_protected": "logout_protected",
             "screenshot_consent": "screenshot_consent",
+            "action_modes": "action_modes",
             "privacy_blur": "privacy_blur",
             "ip_policy": "user_ip_policy",
         }
@@ -410,9 +423,10 @@ class MainTrackerWorker:
             logging.info(f"[MainTracker] Sensitive app '{app_name}' active — skipping screenshot.")
             return
 
-        # Respect Screenshot Consent when UI is visible
-        ui_mode = self.cfg.get("ui_mode", "with_ui")
-        consent = "silent" if ui_mode == "silent" else self.cfg.get("screenshot_consent", "silent")
+        # Respect standalone Periodic vs Instant Screenshot Action Modes (both default to 'silent')
+        action_modes = self.cfg.get("action_modes") if isinstance(self.cfg.get("action_modes"), dict) else {}
+        shot_key = "instant_screenshot" if priority == 1 else "periodic_screenshot"
+        consent = action_modes.get(shot_key) or action_modes.get("screenshot") or self.cfg.get("screenshot_consent", "silent")
         if consent == "ask" and self.on_consent_prompt:
             allowed = self.on_consent_prompt(priority == 1)
             if not allowed:

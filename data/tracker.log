@@ -1,993 +1,173 @@
-2026-11-20 11:19:02,837 - INFO - --- Application Starting ---
-2026-11-20 11:19:02,850 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:19:02,850 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:19:38,182 - INFO - Attempting login at: http://127.0.0.1:8000/api/login
-2026-11-20 11:19:38,847 - INFO - Login Response: 200
-2026-11-20 11:19:38,901 - INFO - Capturing screenshot...
-2026-11-20 11:19:38,901 - INFO - SystemTracker started.
-2026-11-20 11:19:42,924 - INFO - Screenshot uploaded successfully.
-2026-11-20 11:19:45,152 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:19:45,152 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:20:05,764 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:20:05,764 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:20:26,175 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:20:26,176 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:20:39,824 - INFO - Activity synced: 22 clicks, 0 keys on 'Inbox - esmith.bidwinnersllc@gmail.com - Gmail - Google Chrome'
-2026-11-20 11:20:46,568 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:20:46,568 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:21:07,276 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:21:07,276 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:21:27,764 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:21:27,764 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:21:40,373 - INFO - Activity synced: 24 clicks, 0 keys on 'Project Management With HR. - Google Chrome'
-2026-11-20 11:21:48,160 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:21:48,160 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:22:08,610 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:22:08,610 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:22:28,964 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:22:28,964 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:22:40,643 - INFO - Activity synced: 27 clicks, 0 keys on 'Untitled (Workspace) - Antigravity IDE - tracker.log.1'
-2026-11-20 11:22:49,382 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:22:49,383 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:23:09,860 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 11:23:09,860 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 11:23:24,009 - INFO - SystemTracker stopped.
-2026-11-20 19:25:15,502 - INFO - --- Application Starting ---
-2026-11-20 19:25:15,502 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:25:15,502 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:25:47,684 - INFO - Attempting login at: http://127.0.0.1:8000/api/login
-2026-11-20 19:25:48,208 - INFO - Login Response: 200
-2026-11-20 19:25:48,290 - INFO - Capturing screenshot...
-2026-11-20 19:25:48,290 - INFO - SystemTracker started.
-2026-11-20 19:25:52,296 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:25:52,871 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:25:52,871 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:26:13,355 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:26:13,355 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:26:31,876 - INFO - Remote screenshot trigger detected!
-2026-11-20 19:26:31,876 - INFO - Capturing screenshot...
-2026-11-20 19:26:35,087 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:26:35,706 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:26:35,706 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:26:48,347 - INFO - Activity synced: 14 clicks, 0 keys on 'Untitled (Workspace) - Antigravity IDE - sidebarItems.jsx'
-2026-11-20 19:26:56,225 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:26:56,225 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:27:16,622 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:27:16,622 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:27:37,251 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:27:37,251 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:27:48,825 - INFO - Activity synced: 28 clicks, 2 keys on 'Untitled (Workspace) - Antigravity IDE - config.json'
-2026-11-20 19:27:57,678 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:27:57,686 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:27:57,690 - INFO - Screenshot interval changed from 300 to 10 seconds.
-2026-11-20 19:27:58,454 - INFO - Capturing screenshot...
-2026-11-20 19:28:01,483 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:28:08,970 - INFO - Capturing screenshot...
-2026-11-20 19:28:12,116 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:28:18,068 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:28:18,068 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:28:19,570 - INFO - Capturing screenshot...
-2026-11-20 19:28:22,842 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:28:30,270 - INFO - Capturing screenshot...
-2026-11-20 19:28:33,281 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:28:38,490 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:28:38,490 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:28:40,730 - INFO - Capturing screenshot...
-2026-11-20 19:28:43,816 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:28:49,464 - INFO - Activity synced: 25 clicks, 0 keys on 'Project Management With HR. - Google Chrome'
-2026-11-20 19:28:51,531 - INFO - Capturing screenshot...
-2026-11-20 19:28:54,620 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:01,790 - INFO - Capturing screenshot...
-2026-11-20 19:29:10,138 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:10,224 - INFO - SystemTracker stopped.
-2026-11-20 19:29:10,465 - INFO - Using config file: D:\rehan\tracker-apps\tracker-apps\config.json
-2026-11-20 19:29:10,465 - INFO - Loaded API_BASE_URL: http://127.0.0.1:8000
-2026-11-20 19:29:10,496 - INFO - Capturing screenshot...
-2026-11-20 19:29:10,496 - INFO - SystemTracker started.
-2026-11-20 19:29:13,361 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:20,770 - INFO - Capturing screenshot...
-2026-11-20 19:29:23,979 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:31,505 - INFO - Capturing screenshot...
-2026-11-20 19:29:34,809 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:42,237 - INFO - Capturing screenshot...
-2026-11-20 19:29:45,259 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:29:52,716 - INFO - Capturing screenshot...
-2026-11-20 19:29:55,888 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:30:03,291 - INFO - Capturing screenshot...
-2026-11-20 19:30:06,456 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:30:25,858 - INFO - Activity synced: 21 clicks, 0 keys on 'Project Management With HR. - Google Chrome'
-2026-11-20 19:30:26,886 - INFO - Capturing screenshot...
-2026-11-20 19:30:30,019 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:30:37,500 - INFO - Capturing screenshot...
-2026-11-20 19:30:40,631 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:30:48,408 - INFO - Capturing screenshot...
-2026-11-20 19:30:51,400 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:30:58,936 - INFO - Capturing screenshot...
-2026-11-20 19:31:01,732 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:31:09,132 - INFO - Capturing screenshot...
-2026-11-20 19:31:12,210 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:31:13,408 - INFO - Activity synced: 21 clicks, 17 keys on 'Untitled (Workspace) - Antigravity IDE - config.json'
-2026-11-20 19:31:19,726 - INFO - Capturing screenshot...
-2026-11-20 19:31:22,622 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:31:30,103 - INFO - Capturing screenshot...
-2026-11-20 19:31:33,384 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:31:40,812 - INFO - Capturing screenshot...
-2026-11-20 19:31:43,952 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:31:51,415 - INFO - Capturing screenshot...
-2026-11-20 19:31:54,384 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:01,865 - INFO - Capturing screenshot...
-2026-11-20 19:32:04,835 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:12,253 - INFO - Capturing screenshot...
-2026-11-20 19:32:15,287 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:16,463 - INFO - Activity synced: 1 clicks, 264 keys on 'Untitled (Workspace) - Antigravity IDE - config.json'
-2026-11-20 19:32:22,780 - INFO - Capturing screenshot...
-2026-11-20 19:32:25,919 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:33,355 - INFO - Capturing screenshot...
-2026-11-20 19:32:36,256 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:43,731 - INFO - Capturing screenshot...
-2026-11-20 19:32:46,766 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:32:54,379 - INFO - Capturing screenshot...
-2026-11-20 19:32:57,644 - INFO - Screenshot uploaded successfully.
-2026-11-20 19:33:04,398 - INFO - Capturing screenshot...
-2026-11-20 19:33:06,511 - ERROR - Failed to capture/upload screenshot: HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: /api/track/screenshot (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
-2026-12-03 22:56:22,497 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 22:56:22,500 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-03 22:56:22,525 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-03 22:56:22,730 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:56:22,952 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 22:56:23,008 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 22:56:25,878 [INFO] [UploadQueue] Uploaded shot-709ca11faad54ea0 (priority=0)
-2026-12-03 22:56:37,832 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:56:52,909 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:57:07,979 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:57:23,055 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:57:38,129 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:57:53,195 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:58:08,278 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:58:23,342 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:58:23,945 [INFO] [UploadQueue] Uploaded shot-9f11ccfc49674832 (priority=0)
-2026-12-03 22:58:38,447 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:58:53,527 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:59:08,594 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 22:59:08,911 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-03 23:03:58,972 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:03:58,974 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-03 23:03:58,995 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-03 23:03:59,182 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:03:59,414 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:03:59,458 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:04:03,156 [INFO] [UploadQueue] Uploaded shot-0257daacd2624516 (priority=0)
-2026-12-03 23:04:14,251 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:04:29,310 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:04:44,432 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:04:59,486 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:05:14,578 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:05:29,654 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:05:44,789 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:05:59,898 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:06:04,318 [INFO] [UploadQueue] Uploaded shot-b38e56fd2de44055 (priority=0)
-2026-12-03 23:06:15,450 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:06:30,568 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:06:46,190 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:07:01,249 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:07:16,306 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:07:31,339 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:07:46,424 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:08:01,504 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:08:05,754 [INFO] [UploadQueue] Uploaded shot-328455315a134352 (priority=0)
-2026-12-03 23:08:16,591 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:08:31,693 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:08:46,764 [INFO] [Ably] Backend ABLY_API_KEY not configured yet — running in HTTP-only mode.
-2026-12-03 23:08:49,399 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-03 23:13:03,229 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:13:03,231 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-03 23:13:03,252 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-03 23:13:03,686 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:13:03,775 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:13:04,452 [INFO] Websocket connected
-2026-12-03 23:13:04,457 [INFO] [Ably] Realtime connected (v3, conn=ypfGqpAada).
-2026-12-03 23:13:04,458 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-03 23:13:04,459 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-03 23:13:04,459 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-03 23:13:04,554 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-03 23:13:04,554 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-03 23:13:04,560 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-03 23:13:04,566 [INFO] [Ably] Attached: tenant:1:config
-2026-12-03 23:13:07,776 [INFO] [UploadQueue] Uploaded shot-78cdc9072e9b4615 (priority=0)
-2026-12-03 23:13:07,843 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:13:07,876 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:13:24,436 [INFO] [MainTracker] Ably event 'webrtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:13:43,455 [INFO] [MainTracker] Ably event 'webrtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:14:52,121 [INFO] [MainTracker] Ably event 'webrtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:15:09,561 [INFO] [UploadQueue] Uploaded shot-968b7e281174406d (priority=0)
-2026-12-03 23:15:21,215 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-03 23:15:21,268 [INFO] [Ably] WS closed: None None
-2026-12-03 23:15:21,316 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-03 23:17:10,906 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-03 23:17:11,095 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:17:11,097 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-03 23:17:11,122 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-03 23:17:11,463 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:17:11,595 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:17:12,113 [INFO] Websocket connected
-2026-12-03 23:17:12,119 [INFO] [Ably] Realtime connected (v3, conn=Ao0UAwNFSL).
-2026-12-03 23:17:12,119 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-03 23:17:12,120 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-03 23:17:12,120 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-03 23:17:12,231 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-03 23:17:12,234 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-03 23:17:12,235 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-03 23:17:12,237 [INFO] [Ably] Attached: tenant:1:config
-2026-12-03 23:17:15,243 [INFO] [UploadQueue] Uploaded shot-371d2b85f66f4de4 (priority=0)
-2026-12-03 23:17:15,312 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:17:15,347 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:18:18,763 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:18:18,868 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:18:21,596 [INFO] [Ably] Presence action=4 state=break on tenant:1:monitor
-2026-12-03 23:18:34,467 [INFO] [Ably] Presence action=4 state=online on tenant:1:monitor
-2026-12-03 23:18:43,214 [INFO] [MainTracker] Ably event 'webrtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:18:52,748 [INFO] [MainTracker] Ably event 'webrtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:19:16,324 [INFO] [UploadQueue] Uploaded shot-7ace8d1fda0c4312 (priority=0)
-2026-12-03 23:21:18,348 [INFO] [UploadQueue] Uploaded shot-f6b8aa451ed54b3b (priority=0)
-2026-12-03 23:21:29,234 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-03 23:21:29,263 [INFO] [Ably] WS closed: None None
-2026-12-03 23:21:29,357 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-03 23:23:34,549 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-03 23:23:35,189 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:23:35,213 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-03 23:23:35,314 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-03 23:23:36,164 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:23:36,245 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:23:36,771 [INFO] Websocket connected
-2026-12-03 23:23:36,781 [INFO] [Ably] Realtime connected (v3, conn=m0p5RXoCgv).
-2026-12-03 23:23:36,781 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-03 23:23:36,782 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-03 23:23:36,783 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-03 23:23:36,856 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-03 23:23:36,911 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-03 23:23:36,912 [INFO] [Ably] Attached: tenant:1:config
-2026-12-03 23:23:36,913 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-03 23:23:36,914 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-03 23:23:37,090 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-03 23:23:40,402 [INFO] [UploadQueue] Uploaded shot-879cf9900e2b4669 (priority=0)
-2026-12-03 23:24:13,730 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:24:13,730 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-03 23:24:13,832 [INFO] Connection(0) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:13,834 [INFO] Connection(0) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:13,835 [INFO] Connection(0) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:13,888 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-03 23:24:13,891 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:13,891 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:13,891 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:13,891 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:13,892 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 54280) -> ('192.168.18.158', 61991)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:13,892 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-03 23:24:13,892 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:13,918 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:13,949 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61992)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:13,980 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,013 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 54280) -> ('192.168.18.158', 61991)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,013 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:24:14,026 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 54280) -> ('192.168.18.158', 61991)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-03 23:24:14,026 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.FROZEN -> removed
-2026-12-03 23:24:14,027 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.FROZEN -> removed
-2026-12-03 23:24:14,027 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000::a', 61994)) State.FROZEN -> removed
-2026-12-03 23:24:14,027 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000::a', 61994)) State.FROZEN -> removed
-2026-12-03 23:24:14,028 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000::a', 61994)) State.FROZEN -> removed
-2026-12-03 23:24:14,028 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 54280) -> ('139.135.32.54', 55512)) State.FROZEN -> removed
-2026-12-03 23:24:14,028 [INFO] Connection(0) ICE completed
-2026-12-03 23:24:14,062 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-03 23:24:14,086 [INFO] [WebRTC] DataChannel opened: control
-2026-12-03 23:24:14,509 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,571 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61993)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,634 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 54277) -> ('2400:adc5:421:9000::a', 61994)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,711 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 54278) -> ('2400:adc5:421:9000::a', 61994)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:14,791 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 54279) -> ('2400:adc5:421:9000::a', 61994)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:26,278 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-03 23:24:26,280 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-03 23:24:26,877 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:24:29,883 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:24:29,883 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-03 23:24:29,922 [INFO] Connection(2) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:29,923 [INFO] Connection(2) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:29,923 [INFO] Connection(2) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:24:29,974 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-03 23:24:29,976 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:29,977 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:29,977 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:29,977 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:29,977 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 62073) -> ('192.168.18.158', 60485)) State.FROZEN -> State.WAITING
-2026-12-03 23:24:29,978 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-03 23:24:29,978 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,015 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,047 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60486)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,078 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,102 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:24:30,109 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 62073) -> ('192.168.18.158', 60485)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,115 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 62073) -> ('192.168.18.158', 60485)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-03 23:24:30,117 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.FROZEN -> removed
-2026-12-03 23:24:30,118 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.FROZEN -> removed
-2026-12-03 23:24:30,118 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000::a', 60488)) State.FROZEN -> removed
-2026-12-03 23:24:30,119 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000::a', 60488)) State.FROZEN -> removed
-2026-12-03 23:24:30,120 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000::a', 60488)) State.FROZEN -> removed
-2026-12-03 23:24:30,120 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 62073) -> ('139.135.32.54', 55562)) State.FROZEN -> removed
-2026-12-03 23:24:30,121 [INFO] Connection(2) ICE completed
-2026-12-03 23:24:30,136 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-03 23:24:30,161 [INFO] [WebRTC] DataChannel opened: control
-2026-12-03 23:24:30,588 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,651 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60487)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,714 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 62070) -> ('2400:adc5:421:9000::a', 60488)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,775 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 62071) -> ('2400:adc5:421:9000::a', 60488)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:30,838 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 62072) -> ('2400:adc5:421:9000::a', 60488)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:24:59,453 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-03 23:24:59,455 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-03 23:25:00,239 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:25:39,622 [INFO] [UploadQueue] Uploaded shot-a5f745b0ea6c4614 (priority=0)
-2026-12-03 23:26:45,382 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:26:45,383 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-03 23:26:45,417 [INFO] Connection(4) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:26:45,417 [INFO] Connection(4) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:26:45,417 [INFO] Connection(4) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:26:45,464 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-03 23:26:45,466 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,466 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,466 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,467 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,467 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 61113) -> ('192.168.18.158', 57698)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,467 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-03 23:26:45,467 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,489 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,521 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 57699)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,553 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,591 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 61113) -> ('192.168.18.158', 57698)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,592 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:26:45,593 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 61113) -> ('192.168.18.158', 57698)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-03 23:26:45,594 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 61113) -> ('139.135.32.54', 55797)) State.FROZEN -> State.WAITING
-2026-12-03 23:26:45,616 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 61113) -> ('139.135.32.54', 55797)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:45,643 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.FROZEN -> removed
-2026-12-03 23:26:45,643 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.FROZEN -> removed
-2026-12-03 23:26:45,643 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000::a', 57701)) State.FROZEN -> removed
-2026-12-03 23:26:45,643 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000::a', 57701)) State.FROZEN -> removed
-2026-12-03 23:26:45,644 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000::a', 57701)) State.FROZEN -> removed
-2026-12-03 23:26:45,644 [INFO] Connection(4) ICE completed
-2026-12-03 23:26:45,650 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-03 23:26:45,660 [INFO] [WebRTC] DataChannel opened: control
-2026-12-03 23:26:46,065 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:46,143 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57700)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:46,208 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 61110) -> ('2400:adc5:421:9000::a', 57701)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:46,284 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61111) -> ('2400:adc5:421:9000::a', 57701)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:46,362 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 61112) -> ('2400:adc5:421:9000::a', 57701)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:26:52,965 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-03 23:26:52,967 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-03 23:26:53,122 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:27:41,839 [INFO] [UploadQueue] Uploaded shot-8a4e4b6026d24ee5 (priority=0)
-2026-12-03 23:29:42,883 [INFO] [UploadQueue] Uploaded shot-792bec2858514b27 (priority=0)
-2026-12-03 23:31:44,377 [INFO] [UploadQueue] Uploaded shot-627585b8ab9148bc (priority=0)
-2026-12-03 23:33:17,637 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:33:17,638 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-03 23:33:17,663 [INFO] Connection(6) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:33:17,663 [INFO] Connection(6) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:33:17,664 [INFO] Connection(6) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:33:17,725 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-03 23:33:17,728 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,729 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55392) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,730 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,731 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60362)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,731 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55394) -> ('192.168.18.158', 60360)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,731 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-03 23:33:17,732 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,760 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55392) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,792 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 60361)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,822 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60362)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,863 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:33:17,865 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55394) -> ('192.168.18.158', 60360)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,870 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55392) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60362)) State.FROZEN -> State.IN_PROGRESS
-2026-12-03 23:33:17,873 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55394) -> ('192.168.18.158', 60360)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-03 23:33:17,874 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55394) -> ('139.135.32.54', 56772)) State.FROZEN -> State.WAITING
-2026-12-03 23:33:17,899 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55394) -> ('139.135.32.54', 56772)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:17,923 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60362)) State.FROZEN -> removed
-2026-12-03 23:33:17,923 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000::a', 60363)) State.FROZEN -> removed
-2026-12-03 23:33:17,924 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55392) -> ('2400:adc5:421:9000::a', 60363)) State.FROZEN -> removed
-2026-12-03 23:33:17,924 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000::a', 60363)) State.FROZEN -> removed
-2026-12-03 23:33:17,924 [INFO] Connection(6) ICE completed
-2026-12-03 23:33:17,933 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-03 23:33:17,941 [INFO] [WebRTC] DataChannel opened: control
-2026-12-03 23:33:18,394 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 60362)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:18,469 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55391) -> ('2400:adc5:421:9000::a', 60363)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:18,549 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55392) -> ('2400:adc5:421:9000::a', 60363)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:18,611 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 55393) -> ('2400:adc5:421:9000::a', 60363)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:33:20,397 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-03 23:33:20,400 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-03 23:33:20,547 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:33:45,887 [INFO] [UploadQueue] Uploaded shot-87ed280881ae477e (priority=0)
-2026-12-03 23:34:39,312 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:34:39,313 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-03 23:34:39,339 [INFO] Connection(8) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:34:39,339 [INFO] Connection(8) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:34:39,341 [INFO] Connection(8) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-03 23:34:39,418 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-03 23:34:39,425 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::a', 50690) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,429 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 50691) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,430 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 50692) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,430 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::a', 50690) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61722)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,430 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 50693) -> ('192.168.18.158', 61720)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,431 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-03 23:34:39,431 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::a', 50690) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,462 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 50691) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,490 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 50692) -> ('2400:adc5:421:9000:78d0:44cb:c313:2427', 61721)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,520 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::a', 50690) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61722)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,552 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 50693) -> ('192.168.18.158', 61720)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,556 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 50693) -> ('192.168.18.158', 61720)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-03 23:34:39,557 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 50693) -> ('139.135.32.54', 55357)) State.FROZEN -> State.WAITING
-2026-12-03 23:34:39,584 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 50693) -> ('139.135.32.54', 55357)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:34:39,617 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 50691) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61722)) State.FROZEN -> State.IN_PROGRESS
-2026-12-03 23:34:39,646 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 50692) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61722)) State.FROZEN -> State.IN_PROGRESS
-2026-12-03 23:34:39,680 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::a', 50690) -> ('2400:adc5:421:9000::a', 61723)) State.FROZEN -> State.IN_PROGRESS
-2026-12-03 23:34:39,710 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 50691) -> ('2400:adc5:421:9000::a', 61723)) State.FROZEN -> State.IN_PROGRESS
-2026-12-03 23:34:39,718 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 50692) -> ('2400:adc5:421:9000::a', 61723)) State.FROZEN -> removed
-2026-12-03 23:34:39,719 [INFO] Connection(8) ICE completed
-2026-12-03 23:34:39,730 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-03 23:34:39,742 [INFO] [WebRTC] DataChannel opened: control
-2026-12-03 23:34:39,773 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-03 23:34:40,420 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:78d0:44cb:c313:2427', 50692) -> ('2400:adc5:421:9000::a', 61723)) State.WAITING -> State.IN_PROGRESS
-2026-12-03 23:35:15,498 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-03 23:35:15,502 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-03 23:35:15,597 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-03 23:35:46,895 [INFO] [UploadQueue] Uploaded shot-05897b4d4d704b7e (priority=0)
-2026-12-03 23:37:26,363 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-03 23:37:26,364 [INFO] [Ably] WS closed: None None
-2026-12-03 23:37:26,638 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 10:02:31,404 [WARNING] Retrying (Retry(total=1, connect=1, read=1, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /api/agent/standby-ping
-2026-12-04 10:02:34,243 [WARNING] Retrying (Retry(total=0, connect=0, read=1, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /api/agent/standby-ping
-2026-12-04 10:02:53,275 [WARNING] Retrying (Retry(total=1, connect=1, read=1, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /api/agent/standby-ping
-2026-12-04 10:02:56,101 [WARNING] Retrying (Retry(total=0, connect=0, read=1, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='127.0.0.1', port=8000): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /api/agent/standby-ping
-2026-12-04 10:03:22,172 [WARNING] Retrying (Retry(total=1, connect=2, read=0, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=8)")': /api/agent/standby-ping
-2026-12-04 10:14:33,701 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:14:33,704 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 10:14:33,732 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 10:14:34,163 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:14:34,221 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:14:34,928 [INFO] Websocket connected
-2026-12-04 10:14:34,937 [INFO] [Ably] Realtime connected (v3, conn=EHWOQEFL-Z).
-2026-12-04 10:14:34,938 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 10:14:34,938 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 10:14:34,938 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 10:14:35,044 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 10:14:35,045 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 10:14:35,049 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 10:14:35,059 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 10:14:41,749 [INFO] [UploadQueue] Uploaded shot-550f105aa1b847da (priority=0)
-2026-12-04 10:14:41,896 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:14:41,925 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:14:59,529 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 10:15:03,725 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:15:03,726 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:15:03,793 [INFO] Connection(0) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:15:03,795 [INFO] Connection(0) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:15:03,795 [INFO] Connection(0) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:15:03,850 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-04 10:15:03,852 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:03,853 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:03,853 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:03,853 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:03,853 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 55014) -> ('192.168.18.158', 57801)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:03,853 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-04 10:15:03,853 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:03,881 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:03,912 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57802)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:03,943 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:03,976 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 55014) -> ('192.168.18.158', 57801)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:03,978 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:15:04,005 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 55014) -> ('192.168.18.158', 57801)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:15:04,006 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 55014) -> ('139.135.32.54', 55389)) State.FROZEN -> State.WAITING
-2026-12-04 10:15:04,008 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 55014) -> ('139.135.32.54', 55389)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:04,013 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.FROZEN -> removed
-2026-12-04 10:15:04,017 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.FROZEN -> removed
-2026-12-04 10:15:04,018 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000::6', 57804)) State.FROZEN -> removed
-2026-12-04 10:15:04,018 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000::6', 57804)) State.FROZEN -> removed
-2026-12-04 10:15:04,019 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000::6', 57804)) State.FROZEN -> removed
-2026-12-04 10:15:04,019 [INFO] Connection(0) ICE completed
-2026-12-04 10:15:04,031 [INFO] [UploadQueue] Uploaded shot-487e3979307b4138 (priority=1)
-2026-12-04 10:15:04,051 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-04 10:15:04,066 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:15:04,437 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:04,500 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57803)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:04,567 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 55011) -> ('2400:adc5:421:9000::6', 57804)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:04,626 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55012) -> ('2400:adc5:421:9000::6', 57804)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:04,704 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55013) -> ('2400:adc5:421:9000::6', 57804)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:15:07,254 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-04 10:15:07,256 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:15:07,385 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:16:27,317 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:config
-2026-12-04 10:16:27,332 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:16:27,921 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:16:27,940 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:16:32,264 [INFO] [UploadQueue] Uploaded shot-4d031b305ba243d6 (priority=0)
-2026-12-04 10:17:39,925 [INFO] [UploadQueue] Uploaded shot-ea53b5acd1cf4cd6 (priority=0)
-2026-12-04 10:18:34,795 [INFO] [UploadQueue] Uploaded shot-89d59ac9560840d1 (priority=0)
-2026-12-04 10:19:35,688 [INFO] [UploadQueue] Uploaded shot-8e5fcb7b5ecc4873 (priority=0)
-2026-12-04 10:20:36,371 [INFO] [UploadQueue] Uploaded shot-5fc870d2457745ca (priority=0)
-2026-12-04 10:21:06,754 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 10:21:11,132 [INFO] [UploadQueue] Uploaded shot-b17bbb6994e640b4 (priority=1)
-2026-12-04 10:21:36,901 [INFO] [UploadQueue] Uploaded shot-78077a6f59cd4a7d (priority=0)
-2026-12-04 10:22:14,196 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:22:14,196 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:22:14,265 [INFO] Connection(2) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:22:14,266 [INFO] Connection(2) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:22:14,266 [INFO] Connection(2) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:22:14,329 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-04 10:22:14,332 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.FROZEN -> State.WAITING
-2026-12-04 10:22:14,333 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.FROZEN -> State.WAITING
-2026-12-04 10:22:14,333 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.FROZEN -> State.WAITING
-2026-12-04 10:22:14,333 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.FROZEN -> State.WAITING
-2026-12-04 10:22:14,333 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63795) -> ('192.168.18.158', 64731)) State.FROZEN -> State.WAITING
-2026-12-04 10:22:14,334 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-04 10:22:14,334 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,335 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,368 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64732)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,399 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,435 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63795) -> ('192.168.18.158', 64731)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,458 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63795) -> ('192.168.18.158', 64731)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:22:14,459 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.FROZEN -> removed
-2026-12-04 10:22:14,459 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.FROZEN -> removed
-2026-12-04 10:22:14,460 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000::6', 64734)) State.FROZEN -> removed
-2026-12-04 10:22:14,460 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:22:14,461 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000::6', 64734)) State.FROZEN -> removed
-2026-12-04 10:22:14,463 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000::6', 64734)) State.FROZEN -> removed
-2026-12-04 10:22:14,463 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63795) -> ('139.135.32.54', 56036)) State.FROZEN -> removed
-2026-12-04 10:22:14,464 [INFO] Connection(2) ICE completed
-2026-12-04 10:22:14,476 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-04 10:22:14,495 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:22:14,899 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:14,960 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64733)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:15,032 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63792) -> ('2400:adc5:421:9000::6', 64734)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:15,114 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63793) -> ('2400:adc5:421:9000::6', 64734)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:15,191 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63794) -> ('2400:adc5:421:9000::6', 64734)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:22:33,973 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-04 10:22:33,975 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:22:34,099 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:22:38,221 [INFO] [UploadQueue] Uploaded shot-549b820002b54d66 (priority=0)
-2026-12-04 10:23:29,276 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:23:29,277 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:23:29,338 [INFO] Connection(4) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:29,339 [INFO] Connection(4) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:29,340 [INFO] Connection(4) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:29,409 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-04 10:23:29,419 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,420 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,421 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,421 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,421 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 60577) -> ('192.168.18.158', 52209)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,422 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-04 10:23:29,422 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:29,462 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:29,472 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52210)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:29,503 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:29,531 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:23:29,534 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 60577) -> ('192.168.18.158', 52209)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:29,537 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 60577) -> ('192.168.18.158', 52209)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:23:29,538 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 60577) -> ('139.135.32.54', 56103)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:29,543 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.FROZEN -> removed
-2026-12-04 10:23:29,544 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.FROZEN -> removed
-2026-12-04 10:23:29,544 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000::6', 52212)) State.FROZEN -> removed
-2026-12-04 10:23:29,544 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000::6', 52212)) State.FROZEN -> removed
-2026-12-04 10:23:29,545 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000::6', 52212)) State.FROZEN -> removed
-2026-12-04 10:23:29,545 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 60577) -> ('139.135.32.54', 56103)) State.WAITING -> removed
-2026-12-04 10:23:29,545 [INFO] Connection(4) ICE completed
-2026-12-04 10:23:29,562 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-04 10:23:29,570 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:23:30,012 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:30,073 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52211)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:30,132 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::6', 60574) -> ('2400:adc5:421:9000::6', 52212)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:30,195 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 60575) -> ('2400:adc5:421:9000::6', 52212)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:30,277 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 60576) -> ('2400:adc5:421:9000::6', 52212)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:38,670 [INFO] [UploadQueue] Uploaded shot-3b403aadae084101 (priority=0)
-2026-12-04 10:23:52,860 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-04 10:23:52,869 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:23:52,871 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:23:54,965 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:23:54,966 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:23:54,992 [INFO] Connection(6) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:54,992 [INFO] Connection(6) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:54,992 [INFO] Connection(6) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:23:55,046 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-04 10:23:55,048 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,048 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,048 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,048 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,049 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 53219) -> ('192.168.18.158', 55742)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,049 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-04 10:23:55,049 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,088 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,114 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 55743)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,147 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,173 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 53219) -> ('192.168.18.158', 55742)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,173 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:23:55,175 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 53219) -> ('192.168.18.158', 55742)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:23:55,176 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 53219) -> ('139.135.32.54', 56121)) State.FROZEN -> State.WAITING
-2026-12-04 10:23:55,207 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 53219) -> ('139.135.32.54', 56121)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,227 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.FROZEN -> removed
-2026-12-04 10:23:55,227 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.FROZEN -> removed
-2026-12-04 10:23:55,228 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000::6', 55745)) State.FROZEN -> removed
-2026-12-04 10:23:55,228 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000::6', 55745)) State.FROZEN -> removed
-2026-12-04 10:23:55,228 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000::6', 55745)) State.FROZEN -> removed
-2026-12-04 10:23:55,228 [INFO] Connection(6) ICE completed
-2026-12-04 10:23:55,234 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-04 10:23:55,242 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:23:55,620 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,683 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 55744)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,760 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::6', 53216) -> ('2400:adc5:421:9000::6', 55745)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,823 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53217) -> ('2400:adc5:421:9000::6', 55745)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:23:55,902 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 53218) -> ('2400:adc5:421:9000::6', 55745)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:24:01,557 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-04 10:24:01,559 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:24:01,765 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:24:28,629 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:24:28,632 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:24:28,633 [INFO] [UI] Hidden (Silent Mode) active.
-2026-12-04 10:24:29,126 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:24:29,127 [INFO] [UI] Hidden (Silent Mode) active.
-2026-12-04 10:24:31,479 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:24:31,481 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:24:31,490 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:24:31,947 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:24:31,975 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:24:39,771 [INFO] [UploadQueue] Uploaded shot-87a1bf4ee6e54e8c (priority=0)
-2026-12-04 10:24:44,577 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:24:44,580 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:24:44,605 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:24:45,031 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:24:45,054 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:24:55,620 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:24:55,623 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:24:55,648 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:24:56,113 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:24:56,139 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:25:40,698 [INFO] [UploadQueue] Uploaded shot-bf3783a6566a46a4 (priority=0)
-2026-12-04 10:26:23,593 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:26:23,601 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:26:23,657 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:26:24,075 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:26:24,099 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:26:41,112 [INFO] [UploadQueue] Uploaded shot-525b6556917c4c08 (priority=0)
-2026-12-04 10:26:59,448 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:26:59,534 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:27:22,488 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:26,933 [INFO] [UploadQueue] Uploaded shot-b0786705c39c42fc (priority=1)
-2026-12-04 10:27:43,548 [INFO] [UploadQueue] Uploaded shot-f20d955a39044b1d (priority=0)
-2026-12-04 10:27:44,265 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:44,265 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:27:44,285 [INFO] Connection(8) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:44,285 [INFO] Connection(8) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:44,285 [INFO] Connection(8) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:44,327 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-04 10:27:44,328 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,328 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 59273) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,328 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,328 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57041)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,328 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 59275) -> ('192.168.18.158', 57039)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,329 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-04 10:27:44,329 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,358 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 59273) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,389 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 57040)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,420 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57041)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,432 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 59275) -> ('192.168.18.158', 57039)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,434 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 59275) -> ('192.168.18.158', 57039)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:27:44,434 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 59275) -> ('139.135.32.54', 56605)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:44,439 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:44,466 [INFO] Connection(8) Check CandidatePair(('192.168.18.158', 59275) -> ('139.135.32.54', 56605)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:44,497 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 59273) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57041)) State.FROZEN -> State.IN_PROGRESS
-2026-12-04 10:27:44,506 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57041)) State.FROZEN -> removed
-2026-12-04 10:27:44,506 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000::6', 57042)) State.FROZEN -> removed
-2026-12-04 10:27:44,507 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 59273) -> ('2400:adc5:421:9000::6', 57042)) State.FROZEN -> removed
-2026-12-04 10:27:44,507 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000::6', 57042)) State.FROZEN -> removed
-2026-12-04 10:27:44,507 [INFO] Connection(8) ICE completed
-2026-12-04 10:27:44,534 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-04 10:27:44,539 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:27:44,961 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 57041)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:45,023 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000::6', 59272) -> ('2400:adc5:421:9000::6', 57042)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:45,085 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 59273) -> ('2400:adc5:421:9000::6', 57042)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:45,148 [INFO] Connection(8) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 59274) -> ('2400:adc5:421:9000::6', 57042)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:46,496 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-04 10:27:46,498 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:27:46,934 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:49,936 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:49,936 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:27:49,953 [INFO] Connection(10) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:49,953 [INFO] Connection(10) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:49,953 [INFO] Connection(10) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:27:50,010 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-04 10:27:50,013 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,014 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,014 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,015 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,015 [INFO] Connection(10) Check CandidatePair(('192.168.18.158', 52217) -> ('192.168.18.158', 52206)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,015 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-04 10:27:50,016 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,048 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,078 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52207)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,108 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,124 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:27:50,140 [INFO] Connection(10) Check CandidatePair(('192.168.18.158', 52217) -> ('192.168.18.158', 52206)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,142 [INFO] Connection(10) Check CandidatePair(('192.168.18.158', 52217) -> ('192.168.18.158', 52206)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:27:50,143 [INFO] Connection(10) Check CandidatePair(('192.168.18.158', 52217) -> ('139.135.32.54', 56617)) State.FROZEN -> State.WAITING
-2026-12-04 10:27:50,175 [INFO] Connection(10) Check CandidatePair(('192.168.18.158', 52217) -> ('139.135.32.54', 56617)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,192 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.FROZEN -> removed
-2026-12-04 10:27:50,192 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.FROZEN -> removed
-2026-12-04 10:27:50,192 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000::6', 52209)) State.FROZEN -> removed
-2026-12-04 10:27:50,193 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000::6', 52209)) State.FROZEN -> removed
-2026-12-04 10:27:50,193 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000::6', 52209)) State.FROZEN -> removed
-2026-12-04 10:27:50,193 [INFO] Connection(10) ICE completed
-2026-12-04 10:27:50,202 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-04 10:27:50,215 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:27:50,564 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,621 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52208)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,680 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000::6', 52214) -> ('2400:adc5:421:9000::6', 52209)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,744 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52215) -> ('2400:adc5:421:9000::6', 52209)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:50,805 [INFO] Connection(10) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52216) -> ('2400:adc5:421:9000::6', 52209)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:27:57,646 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-04 10:27:57,647 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:27:58,168 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:28:02,934 [INFO] [MainTracker] Ably event 'force_logout' on tenant:1:device:PC-085BEB81
-2026-12-04 10:28:02,936 [INFO] [MainTracker] Force logout received from Admin — shutting down tracker.
-2026-12-04 10:28:02,939 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 10:28:02,945 [INFO] [Ably] WS closed: None None
-2026-12-04 10:28:03,042 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 10:28:18,442 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-04 10:28:18,588 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:28:18,591 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 10:28:18,611 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 10:28:18,898 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:28:18,925 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:28:19,665 [INFO] Websocket connected
-2026-12-04 10:28:19,670 [INFO] [Ably] Realtime connected (v3, conn=wPqq8nb3S4).
-2026-12-04 10:28:19,670 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 10:28:19,671 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 10:28:19,672 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 10:28:19,777 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 10:28:19,779 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 10:28:19,779 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 10:28:19,779 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 10:28:22,684 [INFO] [UploadQueue] Uploaded shot-62f78f7615dd408c (priority=0)
-2026-12-04 10:28:22,758 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:28:22,781 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:28:26,956 [INFO] [MainTracker] Ably event 'force_logout' on tenant:1:device:PC-085BEB81
-2026-12-04 10:28:26,957 [INFO] [MainTracker] Force logout received from Admin — shutting down tracker.
-2026-12-04 10:28:26,957 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 10:28:27,063 [INFO] [Ably] WS closed: 1000 None
-2026-12-04 10:28:27,065 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 10:29:12,453 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-04 10:29:12,576 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:29:12,580 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 10:29:12,615 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 10:29:12,867 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:29:12,889 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:29:13,234 [INFO] Websocket connected
-2026-12-04 10:29:13,235 [INFO] [Ably] Realtime connected (v3, conn=-ZmrMxEWX4).
-2026-12-04 10:29:13,236 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 10:29:13,236 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 10:29:13,236 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 10:29:13,316 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:29:13,340 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:29:13,342 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 10:29:13,342 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 10:29:13,343 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 10:29:13,344 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 10:29:17,190 [INFO] [UploadQueue] Uploaded shot-b3b97a343eb64e53 (priority=0)
-2026-12-04 10:29:50,603 [INFO] [MainTracker] Ably event 'notification-created' on tenant:1:config
-2026-12-04 10:30:08,717 [INFO] [MainTracker] Ably event 'notification-created' on tenant:1:config
-2026-12-04 10:30:17,705 [INFO] [UploadQueue] Uploaded shot-eaf07c21da9c45c1 (priority=0)
-2026-12-04 10:30:18,072 [INFO] [Ably] Presence action=4 state=break on tenant:1:monitor
-2026-12-04 10:36:35,868 [INFO] [Ably] Presence action=4 state=online on tenant:1:monitor
-2026-12-04 10:36:36,287 [INFO] [Capture] Screen unchanged on target 1 — skipped duplicate upload.
-2026-12-04 10:37:41,000 [INFO] [UploadQueue] Uploaded shot-8a0438301ce6433e (priority=0)
-2026-12-04 10:38:00,251 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 10:38:00,271 [INFO] [Ably] WS closed: None None
-2026-12-04 10:38:00,349 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 10:44:04,843 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-04 10:44:05,250 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:44:05,336 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 10:44:05,539 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 10:44:05,942 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:44:06,086 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:44:06,669 [INFO] Websocket connected
-2026-12-04 10:44:06,781 [INFO] [Ably] Realtime connected (v3, conn=72OM7HceNZ).
-2026-12-04 10:44:06,781 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 10:44:06,781 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 10:44:06,782 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 10:44:06,916 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 10:44:06,946 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 10:44:06,946 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 10:44:06,962 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 10:44:06,984 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:44:07,079 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:44:13,039 [INFO] [UploadQueue] Uploaded shot-3181eb601f5f4917 (priority=0)
-2026-12-04 10:44:38,779 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 10:44:44,336 [INFO] [UploadQueue] Uploaded shot-e81ea02820bb48cf (priority=1)
-2026-12-04 10:44:54,707 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:44:54,707 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:44:54,786 [INFO] Connection(0) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:44:54,787 [INFO] Connection(0) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:44:54,787 [INFO] Connection(0) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:44:54,867 [INFO] [WebRTC] Sent SDP answer (mode=screen)
-2026-12-04 10:44:54,871 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:54,871 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:54,872 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:54,872 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:54,872 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 52357) -> ('192.168.18.158', 62349)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:54,872 [INFO] [WebRTC] Connection state (screen): connecting
-2026-12-04 10:44:54,873 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:54,903 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:54,932 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 62350)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:54,962 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:54,993 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 52357) -> ('192.168.18.158', 62349)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:54,997 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 52357) -> ('192.168.18.158', 62349)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:44:54,998 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 52357) -> ('139.135.32.54', 56560)) State.FROZEN -> State.WAITING
-2026-12-04 10:44:55,012 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:44:55,012 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.FROZEN -> removed
-2026-12-04 10:44:55,013 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.FROZEN -> removed
-2026-12-04 10:44:55,013 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000::6', 62352)) State.FROZEN -> removed
-2026-12-04 10:44:55,013 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000::6', 62352)) State.FROZEN -> removed
-2026-12-04 10:44:55,014 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000::6', 62352)) State.FROZEN -> removed
-2026-12-04 10:44:55,014 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 52357) -> ('139.135.32.54', 56560)) State.WAITING -> removed
-2026-12-04 10:44:55,014 [INFO] Connection(0) ICE completed
-2026-12-04 10:44:55,046 [INFO] [WebRTC] Connection state (screen): connected
-2026-12-04 10:44:55,059 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:44:55,482 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:55,545 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 62351)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:55,622 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::6', 52354) -> ('2400:adc5:421:9000::6', 62352)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:55,685 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 52355) -> ('2400:adc5:421:9000::6', 62352)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:55,765 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 52356) -> ('2400:adc5:421:9000::6', 62352)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:44:57,742 [INFO] [WebRTC] Connection state (screen): closed
-2026-12-04 10:44:57,751 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:44:57,890 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:45:01,677 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:45:01,677 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
-2026-12-04 10:45:01,728 [INFO] Connection(2) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:45:01,729 [INFO] Connection(2) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:45:01,729 [INFO] Connection(2) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
-2026-12-04 10:45:01,784 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
-2026-12-04 10:45:01,786 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,787 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63815) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,787 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,787 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64838)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,788 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63817) -> ('192.168.18.158', 64836)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,788 [INFO] [WebRTC] Connection state (audio_only): connecting
-2026-12-04 10:45:01,788 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,814 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63815) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,844 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 64837)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,875 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64838)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,895 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63817) -> ('192.168.18.158', 64836)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,897 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63817) -> ('192.168.18.158', 64836)) State.IN_PROGRESS -> State.SUCCEEDED
-2026-12-04 10:45:01,897 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63817) -> ('139.135.32.54', 56585)) State.FROZEN -> State.WAITING
-2026-12-04 10:45:01,920 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 63817) -> ('139.135.32.54', 56585)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:01,951 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63815) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64838)) State.FROZEN -> State.IN_PROGRESS
-2026-12-04 10:45:01,979 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
-2026-12-04 10:45:01,979 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64838)) State.FROZEN -> removed
-2026-12-04 10:45:01,980 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000::6', 64839)) State.FROZEN -> removed
-2026-12-04 10:45:01,980 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63815) -> ('2400:adc5:421:9000::6', 64839)) State.FROZEN -> removed
-2026-12-04 10:45:01,980 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000::6', 64839)) State.FROZEN -> removed
-2026-12-04 10:45:01,981 [INFO] Connection(2) ICE completed
-2026-12-04 10:45:01,992 [INFO] [WebRTC] Connection state (audio_only): connected
-2026-12-04 10:45:02,001 [INFO] [WebRTC] DataChannel opened: control
-2026-12-04 10:45:02,526 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 64838)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:02,591 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::6', 63814) -> ('2400:adc5:421:9000::6', 64839)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:02,657 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 63815) -> ('2400:adc5:421:9000::6', 64839)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:02,730 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:419c:dc6b:5bd9:34cd', 63816) -> ('2400:adc5:421:9000::6', 64839)) State.WAITING -> State.IN_PROGRESS
-2026-12-04 10:45:05,962 [INFO] [WebRTC] Connection state (audio_only): closed
-2026-12-04 10:45:05,964 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
-2026-12-04 10:45:06,080 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
-2026-12-04 10:45:12,137 [INFO] [UploadQueue] Uploaded shot-ab5f6ca055494eb3 (priority=0)
-2026-12-04 10:46:12,704 [INFO] [UploadQueue] Uploaded shot-389dbacb68a04957 (priority=0)
-2026-12-04 10:46:23,254 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 10:46:23,319 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 10:46:23,346 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:46:23,781 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 10:46:23,812 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 10:47:13,662 [INFO] [UploadQueue] Uploaded shot-0292b5d4cf2d4e7a (priority=0)
-2026-12-04 10:47:39,853 [INFO] [MainTracker] Ably event 'force_logout' on tenant:1:device:PC-085BEB81
-2026-12-04 10:47:39,854 [INFO] [MainTracker] Force logout received from Admin — shutting down tracker.
-2026-12-04 10:47:39,855 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 10:47:39,860 [INFO] [Ably] WS closed: None None
-2026-12-04 10:47:39,980 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 11:20:43,384 [INFO] [UI] Queued Force Logout / Unassign command received on standby poll — clearing local session.
-2026-12-04 11:21:00,776 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:21:00,778 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 11:21:00,809 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 11:21:01,262 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:01,417 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:02,195 [INFO] Websocket connected
-2026-12-04 11:21:02,214 [INFO] [Ably] Realtime connected (v3, conn=6uEWC6LkyU).
-2026-12-04 11:21:02,215 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 11:21:02,215 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 11:21:02,215 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 11:21:02,328 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 11:21:02,329 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 11:21:02,332 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 11:21:02,354 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 11:21:06,407 [INFO] [UploadQueue] Uploaded shot-027973a1d731429a (priority=0)
-2026-12-04 11:21:06,474 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:21:06,501 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:11,280 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 11:21:11,284 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 11:21:11,332 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:11,852 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:21:11,892 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:31,042 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 11:21:35,548 [INFO] [UploadQueue] Uploaded shot-ba167b8497034f5a (priority=1)
-2026-12-04 11:21:50,768 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 11:21:50,778 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 11:21:50,831 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:51,257 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:21:51,290 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:21:57,504 [INFO] [MainTracker] Ably event 'capture_now' on tenant:1:device:PC-085BEB81
-2026-12-04 11:22:09,655 [INFO] [UploadQueue] Uploaded shot-e05fdac1d9eb437b (priority=0)
-2026-12-04 11:22:13,394 [INFO] [UploadQueue] Uploaded shot-39e440eb2b7b4db6 (priority=1)
-2026-12-04 11:22:28,738 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 11:22:28,741 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 11:22:28,780 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:22:29,190 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:22:29,214 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:22:38,374 [INFO] [MainTracker] Ably event 'force_logout' on tenant:1:device:PC-085BEB81
-2026-12-04 11:22:38,374 [INFO] [MainTracker] Force logout received from Admin — shutting down tracker.
-2026-12-04 11:22:38,375 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 11:22:38,380 [INFO] [Ably] WS closed: None None
-2026-12-04 11:22:38,384 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 11:22:38,733 [INFO] [UI] Queued Force Logout / Unassign command received on standby poll — clearing local session.
-2026-12-04 11:22:53,894 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-04 11:22:54,084 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:22:54,085 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 11:22:54,110 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 11:22:54,430 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:22:54,479 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:22:54,766 [INFO] Websocket connected
-2026-12-04 11:22:54,774 [INFO] [Ably] Realtime connected (v3, conn=LOv7C888QI).
-2026-12-04 11:22:54,774 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 11:22:54,774 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 11:22:54,774 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 11:22:54,821 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:22:54,881 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 11:22:54,882 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 11:22:54,882 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 11:22:54,882 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 11:22:54,933 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:22:58,752 [INFO] [UploadQueue] Uploaded shot-a039f5d05e814d4b (priority=0)
-2026-12-04 11:24:00,718 [INFO] [UploadQueue] Uploaded shot-916464a3d35e41a8 (priority=0)
-2026-12-04 11:25:00,263 [INFO] [UploadQueue] Uploaded shot-67c677c6641b4512 (priority=0)
-2026-12-04 11:26:01,177 [INFO] [UploadQueue] Uploaded shot-1d2930c180004bc5 (priority=0)
-2026-12-04 11:27:02,530 [INFO] [UploadQueue] Uploaded shot-ec412b344e9f46c3 (priority=0)
-2026-12-04 11:28:02,827 [INFO] [UploadQueue] Uploaded shot-70e2cf1b265843c1 (priority=0)
-2026-12-04 11:29:03,441 [INFO] [UploadQueue] Uploaded shot-99de22b0f20a4da8 (priority=0)
-2026-12-04 11:30:04,272 [INFO] [UploadQueue] Uploaded shot-aa70f7a0b13a4612 (priority=0)
-2026-12-04 11:31:05,979 [INFO] [UploadQueue] Uploaded shot-5fed2fcc5dd74699 (priority=0)
-2026-12-04 11:31:48,679 [INFO] [MainTracker] Ably event 'config-updated' on tenant:1:device:PC-085BEB81
-2026-12-04 11:31:48,683 [INFO] [MainTracker] Applied live Ably config update to config.json.
-2026-12-04 11:31:49,034 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:31:49,331 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 11:31:49,363 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 11:31:54,347 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 11:31:54,361 [INFO] [Ably] WS closed: None None
-2026-12-04 11:31:54,470 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
-2026-12-04 12:21:08,103 [INFO] [UI] Remote Login command received from Admin — auto-signing in!
-2026-12-04 12:21:08,282 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 12:21:08,286 [INFO] [UploadQueue] Persistent SQLite upload worker started.
-2026-12-04 12:21:08,321 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
-2026-12-04 12:21:08,593 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 12:21:08,709 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 12:21:09,427 [INFO] Websocket connected
-2026-12-04 12:21:09,439 [INFO] [Ably] Realtime connected (v3, conn=mMnq-xSE7t).
-2026-12-04 12:21:09,440 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
-2026-12-04 12:21:09,440 [INFO] [Ably] Attaching to channel: tenant:1:config
-2026-12-04 12:21:09,440 [INFO] [Ably] Attaching to channel: tenant:1:monitor
-2026-12-04 12:21:09,540 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
-2026-12-04 12:21:09,540 [INFO] [Ably] Attached: tenant:1:monitor
-2026-12-04 12:21:09,541 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
-2026-12-04 12:21:09,541 [INFO] [Ably] Attached: tenant:1:config
-2026-12-04 12:21:12,825 [INFO] [UploadQueue] Uploaded shot-977262a55ce7420a (priority=0)
-2026-12-04 12:21:12,890 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 12:21:12,924 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 12:21:35,499 [INFO] [MainTracker] Config synced from server and saved to config.json.
-2026-12-04 12:21:35,609 [INFO] [UI] Visible Full-Window Mode active.
-2026-12-04 12:21:59,284 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
-2026-12-04 12:21:59,286 [INFO] [Ably] WS closed: None None
-2026-12-04 12:21:59,394 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.
+2026-12-07 11:59:02,212 [INFO] [UI] Logs cleared manually by user.
+2026-12-07 11:59:13,294 [WARNING] [Login] HTTP 500 from http://127.0.0.1:8000: {
+    "message": "SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: enterprise, SQL: select * from `users` where `email` = ussturi578
+2026-12-07 11:59:22,432 [WARNING] Retrying (Retry(total=1, connect=2, read=0, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPConnectionPool(host='127.0.0.1', port=8000): Read timed out. (read timeout=8)")': /api/agent/standby-ping
+2026-12-07 11:59:31,683 [INFO] [UploadQueue] Persistent SQLite upload worker started.
+2026-12-07 11:59:31,703 [INFO] [MainTracker] Started for machine PC-085BEB81 (ui_mode=with_ui)
+2026-12-07 11:59:31,788 [INFO] [MainTracker] Config synced from server and saved to config.json.
+2026-12-07 11:59:32,154 [INFO] [UI] Visible Full-Window Mode active.
+2026-12-07 11:59:32,307 [INFO] [UI] Visible Full-Window Mode active.
+2026-12-07 11:59:32,962 [INFO] Websocket connected
+2026-12-07 11:59:32,969 [INFO] [Ably] Realtime connected (v3, conn=t1yD8fsIbL).
+2026-12-07 11:59:32,969 [INFO] [Ably] Attaching to channel: tenant:1:device:PC-085BEB81
+2026-12-07 11:59:32,970 [INFO] [Ably] Attaching to channel: tenant:1:config
+2026-12-07 11:59:32,971 [INFO] [Ably] Attaching to channel: tenant:1:monitor
+2026-12-07 11:59:33,076 [INFO] [Ably] Attached: tenant:1:monitor
+2026-12-07 11:59:33,076 [INFO] [Ably] Presence action=2 state=online on tenant:1:monitor
+2026-12-07 11:59:33,084 [INFO] [Ably] Attached: tenant:1:device:PC-085BEB81
+2026-12-07 11:59:33,085 [INFO] [Ably] Attached: tenant:1:config
+2026-12-07 11:59:36,118 [INFO] [UploadQueue] Uploaded shot-a02ebb03c49847ac (priority=0)
+2026-12-07 11:59:36,176 [INFO] [MainTracker] Config synced from server and saved to config.json.
+2026-12-07 11:59:36,221 [INFO] [UI] Visible Full-Window Mode active.
+2026-12-07 11:59:48,986 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
+2026-12-07 11:59:48,987 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
+2026-12-07 11:59:49,047 [INFO] Connection(0) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 11:59:49,047 [INFO] Connection(0) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 11:59:49,047 [INFO] Connection(0) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 11:59:49,111 [INFO] [WebRTC] Sent SDP answer (mode=listen_only)
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53606) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000::a', 63202)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 53608) -> ('192.168.18.158', 63200)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,113 [INFO] [WebRTC] Connection state (listen_only): connecting
+2026-12-07 11:59:49,113 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,138 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53606) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,169 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 63201)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,185 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000::a', 63202)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,216 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 53608) -> ('192.168.18.158', 63200)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,218 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53606) -> ('2400:adc5:421:9000::a', 63202)) State.FROZEN -> State.IN_PROGRESS
+2026-12-07 11:59:49,219 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 53608) -> ('192.168.18.158', 63200)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-12-07 11:59:49,219 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 53608) -> ('139.135.32.54', 56428)) State.FROZEN -> State.WAITING
+2026-12-07 11:59:49,236 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000::a', 63202)) State.FROZEN -> removed
+2026-12-07 11:59:49,242 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.FROZEN -> removed
+2026-12-07 11:59:49,242 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53606) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.FROZEN -> removed
+2026-12-07 11:59:49,242 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
+2026-12-07 11:59:49,243 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.FROZEN -> removed
+2026-12-07 11:59:49,244 [INFO] Connection(0) Check CandidatePair(('192.168.18.158', 53608) -> ('139.135.32.54', 56428)) State.WAITING -> removed
+2026-12-07 11:59:49,244 [INFO] Connection(0) ICE completed
+2026-12-07 11:59:49,254 [INFO] [WebRTC] Connection state (listen_only): connected
+2026-12-07 11:59:49,263 [INFO] [WebRTC] DataChannel opened: control
+2026-12-07 11:59:49,794 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000::a', 63202)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,857 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000::a', 53605) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,919 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 53606) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 11:59:49,996 [INFO] Connection(0) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 53607) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 63203)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:08,581 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:08,582 [INFO] [WebRTC] Connection state (listen_only): closed
+2026-12-07 12:00:08,595 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
+2026-12-07 12:00:08,596 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
+2026-12-07 12:00:12,370 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:12,370 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
+2026-12-07 12:00:12,396 [INFO] Connection(2) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:12,397 [INFO] Connection(2) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:12,397 [INFO] Connection(2) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:12,442 [INFO] [WebRTC] Sent SDP answer (mode=listen_only)
+2026-12-07 12:00:12,443 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,444 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,444 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,444 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000::a', 61258)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,444 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 61267) -> ('192.168.18.158', 61256)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,444 [INFO] [WebRTC] Connection state (listen_only): connecting
+2026-12-07 12:00:12,444 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,467 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,499 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 61257)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,529 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000::a', 61258)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,554 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 61267) -> ('192.168.18.158', 61256)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,559 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 61267) -> ('192.168.18.158', 61256)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-12-07 12:00:12,559 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:12,559 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 61267) -> ('139.135.32.54', 56453)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:12,591 [INFO] Connection(2) Check CandidatePair(('192.168.18.158', 61267) -> ('139.135.32.54', 56453)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:12,604 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000::a', 61258)) State.FROZEN -> removed
+2026-12-07 12:00:12,605 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000::a', 61258)) State.FROZEN -> removed
+2026-12-07 12:00:12,605 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.FROZEN -> removed
+2026-12-07 12:00:12,605 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.FROZEN -> removed
+2026-12-07 12:00:12,606 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.FROZEN -> removed
+2026-12-07 12:00:12,606 [INFO] Connection(2) ICE completed
+2026-12-07 12:00:12,610 [INFO] [WebRTC] Connection state (listen_only): connected
+2026-12-07 12:00:12,619 [INFO] [WebRTC] DataChannel opened: control
+2026-12-07 12:00:13,040 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000::a', 61258)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:13,105 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000::a', 61258)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:13,157 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000::a', 61264) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:13,227 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 61265) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:13,291 [INFO] Connection(2) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61266) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 61259)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:17,012 [INFO] [WebRTC] Connection state (listen_only): closed
+2026-12-07 12:00:17,014 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
+2026-12-07 12:00:17,115 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:24,117 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:24,119 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
+2026-12-07 12:00:24,139 [INFO] Connection(4) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:24,140 [INFO] Connection(4) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:24,140 [INFO] Connection(4) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:24,195 [INFO] [WebRTC] Sent SDP answer (mode=audio_only)
+2026-12-07 12:00:24,201 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,202 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 56375) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,202 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,203 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000::a', 56368)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,203 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 56377) -> ('192.168.18.158', 56366)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,204 [INFO] [WebRTC] Connection state (audio_only): connecting
+2026-12-07 12:00:24,206 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,242 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 56375) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,274 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 56367)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,305 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000::a', 56368)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,323 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 56377) -> ('192.168.18.158', 56366)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,323 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:24,325 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 56377) -> ('192.168.18.158', 56366)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-12-07 12:00:24,325 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 56377) -> ('139.135.32.54', 56469)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:24,352 [INFO] Connection(4) Check CandidatePair(('192.168.18.158', 56377) -> ('139.135.32.54', 56469)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,385 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 56375) -> ('2400:adc5:421:9000::a', 56368)) State.FROZEN -> State.IN_PROGRESS
+2026-12-07 12:00:24,400 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000::a', 56368)) State.FROZEN -> removed
+2026-12-07 12:00:24,401 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.FROZEN -> removed
+2026-12-07 12:00:24,402 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 56375) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.FROZEN -> removed
+2026-12-07 12:00:24,402 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.FROZEN -> removed
+2026-12-07 12:00:24,402 [INFO] Connection(4) ICE completed
+2026-12-07 12:00:24,420 [INFO] [WebRTC] Connection state (audio_only): connected
+2026-12-07 12:00:24,432 [INFO] [WebRTC] DataChannel opened: control
+2026-12-07 12:00:24,901 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000::a', 56368)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:24,980 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000::a', 56374) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:25,065 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 56375) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:25,132 [INFO] Connection(4) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56376) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 56369)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:36,923 [INFO] [UploadQueue] Uploaded shot-f5128e6e6a184c00 (priority=0)
+2026-12-07 12:00:50,384 [INFO] [WebRTC] Connection state (audio_only): closed
+2026-12-07 12:00:50,388 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
+2026-12-07 12:00:50,508 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:56,249 [INFO] [MainTracker] Ably event 'rtc-offer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:56,249 [INFO] [MainTracker] Received WebRTC offer — establishing direct P2P live video.
+2026-12-07 12:00:56,286 [INFO] Connection(6) Could not bind to 169.254.181.108 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:56,286 [INFO] Connection(6) Could not bind to 169.254.198.120 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:56,286 [INFO] Connection(6) Could not bind to 169.254.211.222 - [WinError 10049] The requested address is not valid in its context
+2026-12-07 12:00:56,337 [INFO] [WebRTC] Sent SDP answer (mode=listen_only)
+2026-12-07 12:00:56,341 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,341 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,342 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,342 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000::a', 52897)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,343 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55598) -> ('192.168.18.158', 52895)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,344 [INFO] [WebRTC] Connection state (listen_only): connecting
+2026-12-07 12:00:56,345 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,383 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,412 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000:a3de:9833:155b:52e8', 52896)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,445 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000::a', 52897)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,477 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55598) -> ('192.168.18.158', 52895)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,480 [INFO] [MainTracker] Ably event 'rtc-answer' on tenant:1:device:PC-085BEB81
+2026-12-07 12:00:56,482 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55598) -> ('192.168.18.158', 52895)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-12-07 12:00:56,483 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55598) -> ('139.135.32.54', 56514)) State.FROZEN -> State.WAITING
+2026-12-07 12:00:56,504 [INFO] Connection(6) Check CandidatePair(('192.168.18.158', 55598) -> ('139.135.32.54', 56514)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:56,537 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000::a', 52897)) State.FROZEN -> removed
+2026-12-07 12:00:56,539 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000::a', 52897)) State.FROZEN -> removed
+2026-12-07 12:00:56,540 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.FROZEN -> removed
+2026-12-07 12:00:56,541 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.FROZEN -> removed
+2026-12-07 12:00:56,542 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.FROZEN -> removed
+2026-12-07 12:00:56,543 [INFO] Connection(6) ICE completed
+2026-12-07 12:00:56,583 [INFO] [WebRTC] Connection state (listen_only): connected
+2026-12-07 12:00:56,600 [INFO] [WebRTC] DataChannel opened: control
+2026-12-07 12:00:56,940 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000::a', 52897)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:57,002 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000::a', 52897)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:57,063 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000::a', 55595) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:57,127 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:a3de:9833:155b:52e8', 55596) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:00:57,187 [INFO] Connection(6) Check CandidatePair(('2400:adc5:421:9000:e161:1183:8d0a:14bb', 55597) -> ('2400:adc5:421:9000:e161:1183:8d0a:14bb', 52898)) State.WAITING -> State.IN_PROGRESS
+2026-12-07 12:01:22,220 [INFO] [WebRTC] Connection state (listen_only): closed
+2026-12-07 12:01:22,221 [INFO] [WebRTC] Peer connection closed cleanly — 0% capture/call active.
+2026-12-07 12:01:22,249 [INFO] [MainTracker] Ably event 'rtc-stop' on tenant:1:device:PC-085BEB81
+2026-12-07 12:01:37,876 [INFO] [UploadQueue] Uploaded shot-df1f1b68a8db49af (priority=0)
+2026-12-07 12:01:41,677 [INFO] [Ably] Presence action=3 state=offline on tenant:1:monitor
+2026-12-07 12:01:41,714 [INFO] [Ably] WS closed: None None
+2026-12-07 12:01:41,784 [INFO] [MainTracker] Stopped cleanly — 0% tracking active.

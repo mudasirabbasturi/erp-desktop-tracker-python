@@ -5,7 +5,7 @@ from pathlib import Path
 from .secure_store import load_secure_json, save_secure_json, validate_api_domain
 
 APP_NAME = "BidwinnersEnterpriseTracker"
-APP_VERSION = "3.2.9"
+APP_VERSION = "3.3.4"
 
 
 def get_data_dir() -> Path:
@@ -41,10 +41,17 @@ DEFAULT_CONFIG = {
     "notification_retention_days": 7,
     "notification_sound_enabled": True,
     "notification_sound": "chime",  # "chime" | "subtle" | "urgent" | "muted" | custom .wav URL
-    "ui_mode": "with_ui",        # "with_ui" | "silent"
+    "ui_mode": "with_ui",
     "logout_protected": True,
     "admin_logout_password": "Admin@2026",
     "screenshot_consent": "silent",  # "silent" | "notify" | "ask"
+    "action_modes": {
+        "periodic_screenshot": "silent",  # "silent" | "notify" | "ask"
+        "instant_screenshot": "silent",   # "silent" | "notify" | "ask"
+        "live_screen": "silent",          # "silent" | "notify" | "ask"
+        "voice_call": "notify",           # "notify" | "ask"
+        "remote_listen": "notify",        # "notify" | "ask"
+    },
     "privacy_blur": False,
     "sensitive_apps": ["1Password", "Bitwarden", "KeePass"],
     "global_allowed_ips": [],

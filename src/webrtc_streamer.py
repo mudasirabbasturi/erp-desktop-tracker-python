@@ -248,12 +248,16 @@ class WebRTCScreenStreamer:
         is_sensitive_fn,
         on_call_state=None,
         on_call_prompt=None,
+        on_screen_notify=None,
+        on_screen_prompt=None,
     ):
         self._get_cfg = get_cfg_fn
         self._get_active_window = get_active_window_fn
         self._is_sensitive = is_sensitive_fn
         self._on_call_state = on_call_state
         self._on_call_prompt = on_call_prompt
+        self._on_screen_notify = on_screen_notify
+        self._on_screen_prompt = on_screen_prompt
 
         self._loop: asyncio.AbstractEventLoop | None = None
         self._thread: threading.Thread | None = None
@@ -347,23 +351,45 @@ class WebRTCScreenStreamer:
         monitor = data.get("monitor", "combined")
         fps = int(data.get("fps", 15))
         session_id = data.get("session_id", "")
-        mode = data.get("mode", "screen")  # 'screen' | 'voice' | 'audio_only'
+        mode = data.get("mode", "screen")  # 'screen' | 'voice' | 'audio_only' | 'listen_only'
         caller_name = data.get("caller_name", "Admin")
 
         if not sdp:
             send_answer_cb({"session_id": session_id, "error": "Missing SDP offer."})
             return
 
-        has_voice = mode in ("voice", "audio_only")
+        is_listen_only = mode == "listen_only"
+        has_voice = mode in ("voice", "audio_only", "listen_only")
         has_screen = mode in ("screen", "voice")
 
         cfg = self._get_cfg() or {}
-        call_mode = cfg.get("call_mode", "auto_connect")
-        if has_voice and call_mode == "ring_to_accept" and self._on_call_prompt:
-            accepted = await asyncio.to_thread(self._on_call_prompt, caller_name)
-            if not accepted:
-                send_answer_cb({"session_id": session_id, "error": f"{caller_name}'s voice call was declined by employee."})
-                return
+        action_modes = cfg.get("action_modes") if isinstance(cfg.get("action_modes"), dict) else {}
+
+        # 1. Per-action Live Screen mode ('silent' | 'notify' | 'ask')
+        if has_screen:
+            screen_mode = str(action_modes.get("live_screen", "silent")).lower()
+            if screen_mode == "ask" and self._on_screen_prompt:
+                allowed = await asyncio.to_thread(self._on_screen_prompt, caller_name)
+                if not allowed:
+                    send_answer_cb({"session_id": session_id, "error": f"{caller_name}'s live screen request was declined by employee."})
+                    return
+            elif screen_mode == "notify" and self._on_screen_notify:
+                try:
+                    self._on_screen_notify(caller_name)
+                except Exception:
+                    pass
+
+        # 2. Per-action Voice Call / Remote Listen mode ('notify' | 'ask')
+        if has_voice:
+            voice_key = "remote_listen" if is_listen_only else "voice_call"
+            voice_mode = str(action_modes.get(voice_key, "notify")).lower()
+            legacy_ring = cfg.get("call_mode", "auto_connect") == "ring_to_accept"
+            if (voice_mode == "ask" or (not is_listen_only and legacy_ring and "voice_call" not in action_modes)) and self._on_call_prompt:
+                prompt_label = f"{caller_name} (Remote Listen)" if is_listen_only else caller_name
+                accepted = await asyncio.to_thread(self._on_call_prompt, prompt_label)
+                if not accepted:
+                    send_answer_cb({"session_id": session_id, "error": f"{caller_name}'s audio session was declined by employee."})
+                    return
 
         try:
             pc = RTCPeerConnection(configuration=RTCConfiguration(iceServers=self._build_ice_servers()))
@@ -385,14 +411,14 @@ class WebRTCScreenStreamer:
                     transceiver.direction = "sendonly"
                     transceiver.sender.replaceTrack(self._screen_track)
                 elif transceiver.kind == "audio" and has_voice:
-                    transceiver.direction = "sendrecv"
+                    transceiver.direction = "sendonly" if is_listen_only else "sendrecv"
                     self._mic_track = MicAudioTrack()
                     transceiver.sender.replaceTrack(self._mic_track)
 
             @pc.on("track")
             def on_incoming_track(track):
                 logging.info(f"[WebRTC] Incoming Admin track: {track.kind}")
-                if track.kind == "audio":
+                if track.kind == "audio" and not is_listen_only:
                     self._speaker_sink = SpeakerAudioSink()
 
                     async def play_audio():
@@ -447,7 +473,8 @@ class WebRTCScreenStreamer:
             async def on_state_change():
                 logging.info(f"[WebRTC] Connection state ({mode}): {pc.connectionState}")
                 if pc.connectionState == "connected" and has_voice and self._on_call_state:
-                    self._on_call_state(True, caller_name)
+                    label = f"listen:{caller_name}" if is_listen_only else caller_name
+                    self._on_call_state(True, label)
                 elif pc.connectionState in ("failed", "closed"):
                     await self._close_peer()
                 elif pc.connectionState == "disconnected":

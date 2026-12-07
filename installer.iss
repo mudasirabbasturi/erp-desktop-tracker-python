@@ -2,7 +2,7 @@
 ; Supports silent auto-updates (/VERYSILENT /SUPPRESSMSGBOXES /NORESTART) without wiping user session!
 
 #define MyAppName "Bidwinners Tracker"
-#define MyAppVersion "3.2.9"
+#define MyAppVersion "3.3.4"
 #define MyAppPublisher "BidEnterprise"
 #define MyAppExeName "BidwinnersTrackerV2.exe"
 #define MyAppIcon "assets\icon.ico"
